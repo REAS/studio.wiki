@@ -1,4 +1,4 @@
-# Configuring the Computer
+### Configuring the Computer
 
 Follow the excellent instructions from Jan Vantomme (@vormplus) at this address:
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
@@ -8,7 +8,7 @@ Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight”
 If installing a work with sound, be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
 
 
-# Audio
+### Audio
 
 This is only needed for works that have audio. 
 
@@ -25,7 +25,7 @@ This is only needed for works that have audio.
 * Make sure the Built-in Output volume of the computer is muted. 
 
 ￼
-# Troubleshooting Audio 
+### Troubleshooting Audio 
 
 If sound is not running, check the Supercollider window. If you see this error: 
 

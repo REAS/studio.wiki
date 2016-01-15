@@ -1,6 +1,6 @@
-Process Compendium, 
-Casey Reas (2004 - present) 
-Updated 20 August 2010 
+Process Compendium,  
+Casey Reas (2004 - present)  
+Updated 20 August 2010  
 
 //
 
@@ -15,26 +15,26 @@ The most important element of Process <NUMBER> is the text. The text is the Proc
 The Elements, Forms, and Behaviors referenced within the Processes are defined in the Library: 
 
 Forms
-`F1: Circle `
-`F2: Line `
+`F1: Circle `  
+`F2: Line `  
 
 
 Behaviors
-`B1: Move in a straight line`
-`B2: Constrain to surface `
-`B3: Change direction while touching another Element`
-`B4: Move away from an overlapping Element `
-`B5: Enter from the opposite edge after moving off the surface`
-`B6: Orient toward the direction of an Element that is touching `
-`B7: Deviate from the current direction`
+`B1: Move in a straight line`  
+`B2: Constrain to surface `  
+`B3: Change direction while touching another Element`  
+`B4: Move away from an overlapping Element `  
+`B5: Enter from the opposite edge after moving off the surface`  
+`B6: Orient toward the direction of an Element that is touching `  
+`B7: Deviate from the current direction`  
 
 
-Elements
-E1: F1 + B1 + B2 + B3 + B4
-E2: F1 + B1 + B5 
-E3: F2 + B1 + B3 + B5 
-E4: F1 + B1 + B2 + B3 
-E5: F2 + B1 + B5 + B6 + B7 
+Elements  
+E1: F1 + B1 + B2 + B3 + B4  
+E2: F1 + B1 + B5  
+E3: F2 + B1 + B3 + B5  
+E4: F1 + B1 + B2 + B3  
+E5: F2 + B1 + B5 + B6 + B7  
 
 
 //

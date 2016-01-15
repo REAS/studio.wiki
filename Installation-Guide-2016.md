@@ -5,32 +5,28 @@ http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installatio
 
 Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight”
 
-If installing a work with sound, be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
-
-
 ### Audio
 
 This is only needed for works that have audio. 
 
-1. Install Supercollider from http://supercollider.github.io/download.html
-
+Install Supercollider from http://supercollider.github.io/download.html
 * Open Supercollider. 
 * Click File —> Open startup file. 
 * Open “Supercollider_.txt”
 * Paste all text from “Supercollider_.txt” in the startup file, then save. 
 
-2. Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
-
+Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
 * Open sound preferences and set Soundflower (2 channel) as input and output. 
 * Make sure the Built-in Output volume of the computer is muted. 
 
-￼
+Be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
+
 ### Troubleshooting Audio 
 
 If sound is not running, check the Supercollider window. If you see this error: 
 
-`input and output sample rates do not match. 44100 != 48000
-could not initialize audio.
+`input and output sample rates do not match. 44100 != 48000`    
+could not initialize audio.`  
 ERROR: server failed to start `
 
 Open Audio MIDI settings and make sure both Soundflower and Built-in Output are set to 48000.0 Hz. 

@@ -1,5 +1,5 @@
-Process Compendium,
-Casey Reas (2004 - present) 
+Process Compendium, Casey Reas (2004 - present)
+ 
 Updated 20 August 2010 
 
 //

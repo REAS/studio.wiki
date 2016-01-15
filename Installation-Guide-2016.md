@@ -10,14 +10,14 @@ Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight”
 This is only needed for works that have audio. 
 
 Install Supercollider from http://supercollider.github.io/download.html
-* Open Supercollider. 
-* Click File —> Open startup file. 
-* Open “Supercollider_.txt”
-* Paste all text from “Supercollider_.txt” in the startup file, then save. 
+* Open Supercollider
+* Click File -> Open startup file
+* Open the “Supercollider_.txt” file for the application
+* Paste all text from “Supercollider_.txt” in the startup file, then save 
 
 Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
-* Open sound preferences and set Soundflower (2 channel) as input and output. 
-* Make sure the Built-in Output volume of the computer is muted. 
+* Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 
+* Make sure the Built-in Output volume of the computer is muted 
 
 Be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
 
@@ -26,12 +26,12 @@ Be sure to add both the application and Supercollider in the “Automatically St
 If sound is not running, check the Supercollider window. If you see this error: 
 
 `input and output sample rates do not match. 44100 != 48000`    
-could not initialize audio.`  
-ERROR: server failed to start `
+`could not initialize audio.`  
+`ERROR: server failed to start `
 
 Open Audio MIDI settings and make sure both Soundflower and Built-in Output are set to 48000.0 Hz. 
 
-To change the volume, do not use the computer’s built-in output volume. Instead, open the output file and find the line of code that reads: 
+To change the volume, do not use the computer’s built-in output volume. Instead, open the Supercollider file and find the line of code that reads: 
 
 `s.volume.volume=10;`
 

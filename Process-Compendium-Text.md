@@ -2,8 +2,11 @@ Process Compendium,
 Casey Reas (2004 - present)  
 Updated 20 August 2010  
 
+//
 
 An Element is a simple machine that is comprised of a Form and one or more Behaviors. A Process defines an environment for Elements and determines how the relationships between the Elements are visualized. For instance, Element 1 takes the form of a circle and one of its behaviors moves it along a straight line at a constant speed. Process 4 fills a surface with Element 1 and draws a line between elements while they overlap. Each Process is a short text that defines a space to explore through multiple interpretations. A Process interpretation in software is a kinetic drawing machine with a beginning but no defined end. It proceeds one step at a time, and at each discrete step, every Element modifies itself according to its behaviors. The corresponding visual forms emerge as the Elements change; each adjustment adds to the previously drawn shapes. During the last seven years, I have continuously refined the system of Forms, Behaviors, Elements, and Processes. The phenomenon of emergence is the core of the exploration and each artwork builds on previous works and informs the next. The system is idiosyncratic and pseudo-scientific, containing references ranging from the history of mathematics to the generation of artificial life. The Process Compendium 2004-2010 consists of two editions of fifteen prints that document Process 4 to Process 18. In each case, two static images have been selected from an infinite number of potential variations. This book documents these prints, alternate software interpretations, and the emergence of the forms through a series of time-lapse images.
+
+//
 
 The most important element of Process <NUMBER> is the text. The text is the Process described in English, written with the intent to translate its content into software. The Elements, Forms, and Behaviors referenced within the Process text are defined in the Library. The software interpretation is secondary to the text. The text leaves many decisions open to the programmer, decisions that must be made using personal judgment. The act of translating the Process from English into a machine language interprets the text. Process <NUMBER> was implemented by <NAME> into the <LANGUAGE> language in <YEAR>. The hardware is inconsequential and in time it will fail. It was selected to be robust, but electronic devices are fragile. If a component of the hardware fails, it may be replaced without diminishing the work. Eventually, compatible components won't be available. When this happens, a new hardware system must be acquired and the software modified for the new platform. 
 
@@ -26,12 +29,13 @@ Behaviors
 
 
 Elements  
-E1: F1 + B1 + B2 + B3 + B4  
-E2: F1 + B1 + B5  
-E3: F2 + B1 + B3 + B5  
-E4: F1 + B1 + B2 + B3  
-E5: F2 + B1 + B5 + B6 + B7  
+`E1: F1 + B1 + B2 + B3 + B4`  
+`E2: F1 + B1 + B5`  
+`E3: F2 + B1 + B3 + B5`  
+`E4: F1 + B1 + B2 + B3`  
+`E5: F2 + B1 + B5 + B6 + B7`    
 
+//
 
 Process 18  
 
@@ -41,6 +45,7 @@ Implemented by Casey Reas
 Summer 2007, Winter 2008   
 Processing 125 / 135  
 
+//
 
 Process 17  
 
@@ -50,6 +55,7 @@ Implemented by Casey Reas
 Summer 2010  
 Processing 1.1  
 
+//
 
 Process 16
 
@@ -59,6 +65,7 @@ Implemented by Casey Reas
 Fall 2006  
 Processing 121  
 
+//
 
 Process 15
 
@@ -68,6 +75,7 @@ Implemented by Casey Reas
 Fall 2006  
 Processing 121  
 
+//
 
 Process 14
 
@@ -77,6 +85,7 @@ Implemented by Casey Reas
 Fall 2006, Winter 2008  
 Processing 122, 135  
 
+//
 
 Process 13
 
@@ -86,6 +95,7 @@ Implemented by Casey Reas
 Fall 2009, Summer 2010  
 Processing 1.0  
 
+//
 
 Process 12
 
@@ -95,6 +105,7 @@ Implemented by Casey Reas
 Fall 2006  
 Processing 121  
 
+//
 
 Process 11
 
@@ -104,6 +115,7 @@ Implemented by Casey Reas
 Summer, Fall 2006  
 Processing 115  
 
+//
 
 Process 10
 
@@ -113,6 +125,7 @@ Implemented by Casey Reas
 Fall 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 9
 
@@ -122,6 +135,7 @@ Implemented by Casey Reas
 Fall 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 8
 
@@ -131,6 +145,7 @@ Implemented by Casey Reas
 Summer 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 7
 
@@ -140,6 +155,7 @@ Implemented by Casey Reas
 Summer 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 6
 
@@ -149,6 +165,7 @@ Implemented by Casey Reas
 Winter 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 5
 
@@ -158,6 +175,7 @@ Implemented by Casey Reas
 Winter 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 4
 
@@ -167,6 +185,7 @@ Implemented by Casey Reas
 Winter 2005  
 C++/OpenGL, Processing 115  
 
+//
 
 Process 3, 2, 1
 

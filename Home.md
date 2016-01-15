@@ -1,3 +1,3 @@
 This is a public collection of documents for REAS Studio.
 
-https://github.com/REAS/studio/wiki/Process-Compendium-Text
+[Process Compendium Text](https://github.com/REAS/studio/wiki/Process-Compendium-Text)

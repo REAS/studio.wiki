@@ -3,7 +3,7 @@ _Draft 15 January 2016_
 The documentation of the work includes:
 - Gold archive optical disk with software and data
 - Silver optical disk with software and data
-- Source code included on disks and as archival prints
+- Source code included on disks and on archival prints
 - README text file with instructions on disks and printed
 - Set of documentation prints, still images of the software
 - Aluminum box

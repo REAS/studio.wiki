@@ -1,6 +1,6 @@
 ### Configure the Computer (OS X)
 
-Follow the excellent instructions from Jan Vantomme (@vormplus) at this address:
+Follow the excellent instructions from Jan Vantomme [@vormplus](https://github.com/vormplus) at this address:
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
 
 Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight”

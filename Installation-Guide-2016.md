@@ -36,7 +36,7 @@ If sound is not running, check the Supercollider window. If you see this error:
 
 Open Audio MIDI settings and make sure both Soundflower and Built-in Output are set to 48000.0 Hz. 
 
-[Audio Devices](https://github.com/REAS/studio/blob/master/images/reas-install-audio-devices.png)
+![Audio Devices](https://github.com/REAS/studio/blob/master/images/reas-install-audio-devices.png)
 
 To change the volume, do not use the computer’s built-in output volume. Instead, open the Supercollider file and find the line of code that reads: 
 
@@ -44,4 +44,4 @@ To change the volume, do not use the computer’s built-in output volume. Instea
 
 Change the value of 10 to a higher or lower number depending on whether you want the piece to be louder or quieter. After entering a number, highlight only this line and press command+enter. 
 
-￼[Change Volume](https://github.com/REAS/studio/blob/master/images/reas-install-supercollider-volume.png)
+!￼[Change Volume](https://github.com/REAS/studio/blob/master/images/reas-install-supercollider-volume.png)

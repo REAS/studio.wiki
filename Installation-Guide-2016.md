@@ -44,4 +44,4 @@ To change the volume, do not use the computer’s built-in output volume. Instea
 
 Change the value of 10 to a higher or lower number depending on whether you want the piece to be louder or quieter. After entering a number, highlight only this line and press command+enter. 
 
-!￼[Change Volume](https://github.com/REAS/studio/blob/master/images/reas-install-supercollider-volume.png)
+![Supercollider Volume](https://github.com/REAS/studio/blob/master/images/reas-install-supercollider-volume.png)

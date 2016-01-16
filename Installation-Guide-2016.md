@@ -19,6 +19,10 @@ Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloa
 * Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 
 * Make sure the Built-in Output volume of the computer is muted 
 
+![Installation Sound Input](https://github.com/REAS/studio/blob/master/images/reas-install-sound-input.png)
+
+![Installation Sound Output](https://github.com/REAS/studio/blob/master/images/reas-install-sound-output.png)
+
 Be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
 
 ### Troubleshooting Audio 

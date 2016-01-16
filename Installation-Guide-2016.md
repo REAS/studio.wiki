@@ -19,11 +19,12 @@ Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloa
 * Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 
 * Make sure the Built-in Output volume of the computer is muted 
 
-![Installation Sound Input](https://github.com/REAS/studio/blob/master/images/reas-install-sound-input.png)
-
-![Installation Sound Output](https://github.com/REAS/studio/blob/master/images/reas-install-sound-output.png)
+![Sound Input](https://github.com/REAS/studio/blob/master/images/reas-install-sound-input.png)
+![Sound Output](https://github.com/REAS/studio/blob/master/images/reas-install-sound-output.png)
 
 Be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
+
+![Login Items](https://github.com/REAS/studio/blob/master/images/reas-install-login.png)
 
 ### Troubleshooting Audio 
 
@@ -35,10 +36,12 @@ If sound is not running, check the Supercollider window. If you see this error:
 
 Open Audio MIDI settings and make sure both Soundflower and Built-in Output are set to 48000.0 Hz. 
 
+[Audio Devices](https://github.com/REAS/studio/blob/master/images/reas-install-audio-devices.png)
+
 To change the volume, do not use the computer’s built-in output volume. Instead, open the Supercollider file and find the line of code that reads: 
 
 `s.volume.volume=10;`
 
 Change the value of 10 to a higher or lower number depending on whether you want the piece to be louder or quieter. After entering a number, highlight only this line and press command+enter. 
 
-￼
+￼[Change Volume](https://github.com/REAS/studio/blob/master/images/reas-install-supercollider-volume.png)

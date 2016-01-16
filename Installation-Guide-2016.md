@@ -1,4 +1,4 @@
-### Configuring the Computer
+### Configure the Computer (OS X)
 
 Follow the excellent instructions from Jan Vantomme (@vormplus) at this address:
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations

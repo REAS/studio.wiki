@@ -7,7 +7,7 @@ Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight”
 
 ### Audio
 
-This is only needed for works that have audio. 
+_This is only needed for works that have audio_
 
 Install Supercollider from http://supercollider.github.io/download.html
 * Open Supercollider

@@ -1,9 +1,57 @@
-### Configure the Computer (OS X)
+### Configure the Computer (OS X 10)
 
-Follow the excellent instructions from Jan Vantomme ([@vormplus](https://github.com/vormplus)) at this address:
+This section was adapted from these excellent, comprehensive instructions from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
 
-Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight” sections of the document.
+#### Energy Saver
+
+To come...
+
+#### Screen Saver
+
+To come...
+
+#### Schedule (start and shut down automatically)
+
+To come...
+
+#### Login Options
+
+To come...
+
+#### Automatically Start
+
+To come...
+
+#### Network
+
+To come...
+
+#### Bluetooth
+
+To come...
+
+#### Universal Access
+
+To come...
+
+#### Display
+
+To come...
+
+#### Dashboard
+
+To come...
+
+#### Spotlight
+
+To come...
+
+#### Remote
+
+To come...
+
+_Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight” sections of the document_
 
 ### Audio
 

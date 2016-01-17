@@ -8,4 +8,4 @@ This is a public collection of documents for REAS Studio.
 
 [Conservation](https://github.com/REAS/studio/wiki/Conservation)
 
-[Notation](https://github.com/REAS/studio/wiki/Notation)
+[Acquisition](https://github.com/REAS/studio/wiki/Acquisition)

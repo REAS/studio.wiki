@@ -1,5 +1,3 @@
-_Draft 15 January 2016_
-
 The documentation of the work includes:
 - Gold archive optical disk with software and data
 - Silver optical disk with software and data

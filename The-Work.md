@@ -1,6 +1,8 @@
 _Draft 15 January 2016_
 
-The work is a set of instructions that defines a system. These instructions exist only to realize visual or audiovisual information, but from the point of view of creating the work and of conservation, the most important aspect of the work is the information encoded in the instructions.
+When the audience enters the room to view the work, they see a moving image. Sometimes the work is a full-room installation and sometimes it's presented more simply on a screen. However, while this is the basis of _experiencing_ the work, what is seen in the room is not the _core_ of the work.
+
+At the center, the work is a set of instructions that defines a system. These instructions exist only to realize visual or audiovisual information, but from the point of view of creating the work and of conservation, the most important aspect of the work is the information encoded in the instructions.
 
 The system is sometimes defined in English, but it's most often defined in source code. There's nothing authentic or precious about the specific source code notation of the work; the instructions can be clearly defined in a number of notation systems. The notation is essential to the work because it clearly codifies it, but the notation is not the work. The software _application_ or _executable_ that is a compiled version of the notation is also essential for experiencing the work, but it's also not the work.
 

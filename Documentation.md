@@ -5,7 +5,7 @@ The documentation of the work includes:
 - Silver optical disk with software and data
 - Source code on archival paper and on disks
 - README text file with instructions on disks
-- Set of archival documentation prints, still images of the software
+- Set of signed, archival documentation prints, still images of the software
 - Aluminum box
 
 The source code has only been included with the documentation since 2014. If the work was collected prior, the source is available on request.

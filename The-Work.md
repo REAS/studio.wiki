@@ -8,7 +8,7 @@ The system is sometimes defined in English, but it's most often defined in sourc
 
 Because it is a set of instructions, the work is fundamental immaterial, but it is always realized as visual or audiovisual phenomena. In fact, the instructions exist only to choreograph form in time and space. This is similar to how a composer works. A score for music uses notation to define a sequence of sounds in the way instructions in source code define a visual system. A score is immaterial like code, but the primary goal of the score is to define a sensory experience. Similarly, a script for a play is a notation system that integrates dialog and stage directions, but it exists primarily to be performed. With all, there is a separation of the notation as one form of the work and the performance of the notation as the manifestation.
 
-While the software _application_ or _executable_ that encodes the system is the most fragile form of the work related to conservation, it's the most useful day to day. It's the element that can be installed and run on a computer so people can experience the work. The software is a digital file; there is no original. It can be copied without any difference between files. 
+While the software _application_ or _executable_ that encodes the system is the most fragile form of the work related to conservation, it's the most useful day to day. It's the element that can be installed and run on a computer so people can experience the work. Unlike more traditional media, there is no _original version_ of this software. It's a digital file that can be copied without any difference.  
 
 [More...]
 

@@ -1,4 +1,4 @@
-_Draft 15 January 2016, updated 17 January 2016_
+_Draft started 15 January 2016, last updated 17 January 2016_
 
 When the audience enters the room to view the work, they see a moving image. Sometimes the work is a full-room installation and sometimes it's presented more simply on a screen. However, while this is the basis of _experiencing_ the work, what is seen in the room is not the _core_ of the work.
 

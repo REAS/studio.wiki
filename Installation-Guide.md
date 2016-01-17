@@ -1,3 +1,5 @@
+This document needs to change fluidly as operating systems change.
+
 ### Configure the Computer (OS X)
 
 Follow the excellent instructions from Jan Vantomme ([@vormplus](https://github.com/vormplus)) at this address:

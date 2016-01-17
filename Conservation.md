@@ -8,9 +8,11 @@ _Notes to be developed in the future:_
 
 Conserving a work of visual art made in a traditional medium, such as a fresco, is difficult but it's a challenge that has been institutionalized. Professionals are trained to negotiate the difficulty while knowledge of specific conservation techniques are well documented. Conserving newer media like photography and film is also a difficult talk, but again, it's a cultural priority that is now embedded in well-established institutions.
 
-I believe that works defined through software are among the most archival artworks ever created. They are fragile in relation to the technology required to support them, but they are robust because they aren't [??] to a specific computer or screen the way a.... They can be modified through time without loosing the essence of the work. 
+Works defined through software are among the most archival artworks ever created. They are fragile in relation to the technologies required to support them, but they are robust because they aren't constructed into a specific material circumstance. Works in software can be emulated, migrated, or reinterpreted to avoid the issues of more physical forms of art created from materials that degrade and change in time.
 
-The only thing getting in the way of preserving a piece of software art is caring about 
+[MORE]
+
+The only thing getting in the way of preserving a piece of software art is caring enough about a particular piece of work to converse it. The techniques mentioned above set the stage for many forms of conversation. 
 
 (Summarize and reflect on Jon Ippolito's "The Lost and the Saved" in RE-COLLECTION.)
 

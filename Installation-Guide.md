@@ -1,17 +1,25 @@
 ### Configure the Computer (OS X 10)
 
-This section was adapted from these excellent, comprehensive instructions from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
+This guide was adapted from these excellent, comprehensive instructions from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
 
-#### Energy Saver
+#### Display
 
 To come...
 
-#### Screen Saver
+#### Disable Screen Saver
 
 To come...
 
-#### Schedule (start and shut down automatically)
+#### Disable Energy Saver
+
+To come...
+
+#### Schedule Automatically Start Up and Shut Down
+
+To come...
+
+#### Start Automatically
 
 To come...
 
@@ -19,39 +27,25 @@ To come...
 
 To come...
 
-#### Automatically Start
+#### Disable Network
 
 To come...
 
-#### Network
+#### Disable Bluetooth
 
 To come...
 
-#### Bluetooth
+#### Disable Universal Access
 
 To come...
 
-#### Universal Access
+#### Disable Dashboard
 
 To come...
 
-#### Display
+#### Disable Spotlight
 
 To come...
-
-#### Dashboard
-
-To come...
-
-#### Spotlight
-
-To come...
-
-#### Remote
-
-To come...
-
-_Skip the instructions for “Desktop”, “Dashboard,  and “Spotlight” sections of the document_
 
 ### Audio
 

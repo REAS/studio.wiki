@@ -12,7 +12,7 @@ Please refer to [The Work](https://github.com/REAS/studio/wiki/The-Work) and [Co
 
 The following images show the documentation for _Process 18 (Software 6)_ as photographed in 2013: 
 
-![](https://github.com/REAS/studio/blob/master/images/reas-documentation-1.jpg)
-![](https://github.com/REAS/studio/blob/master/images/reas-documentation-2.jpg)
-![](https://github.com/REAS/studio/blob/master/images/reas-documentation-3.jpg)
-![](https://github.com/REAS/studio/blob/master/images/reas-documentation-4.jpg)
+![](https://github.com/REAS/studio/blob/master/images/documentation/reas-documentation-1.jpg)
+![](https://github.com/REAS/studio/blob/master/images/documentation/reas-documentation-2.jpg)
+![](https://github.com/REAS/studio/blob/master/images/documentation/reas-documentation-3.jpg)
+![](https://github.com/REAS/studio/blob/master/images/documentation/reas-documentation-4.jpg)

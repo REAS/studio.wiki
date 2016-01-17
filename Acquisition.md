@@ -1,6 +1,6 @@
 _Draft 17 January 2016_
 
-When a work is acquired, the collection receives the [Documentation](https://github.com/REAS/studio/wiki/Documentation) and a computer with the work installed according to the [Installation Guide](https://github.com/REAS/studio/wiki/Installation-Guide).
+When a work is acquired, the collection receives the [Documentation](https://github.com/REAS/studio/wiki/Documentation) and a computer with the work installed according to the [Installation](https://github.com/REAS/studio/wiki/Installation).
 
 The collection is responsible for safely storing the Documentation, including the data included on the optical disks. The collection is responsible for maintaining the computer and for acquiring and maintaining the display hardware after the transfer. Depending on the specific work, the display hardware is a screen or a projector. (The studio maintains guidelines for compatible display hardware.)
 

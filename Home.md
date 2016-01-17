@@ -7,3 +7,5 @@ This is a public collection of documents for REAS Studio.
 [Documentation](https://github.com/REAS/studio/wiki/Documentation)
 
 [Conservation](https://github.com/REAS/studio/wiki/Conservation)
+
+[Notation](https://github.com/REAS/studio/wiki/Notation)

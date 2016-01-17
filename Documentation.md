@@ -10,7 +10,7 @@ _The source code has only been included with the documentation since 2014. If th
 
 Please refer to [The Work](https://github.com/REAS/studio/wiki/The-Work) and [Conservation](https://github.com/REAS/studio/wiki/Conservation) documents for additional essential information.
 
-The following images show the documentation for _Process 18 (Software 6)_, photographed in 2013: 
+The following images show the documentation for _Process 18 (Software 6)_ as photographed in 2013: 
 
 ![](https://github.com/REAS/studio/blob/master/images/reas-documentation-1.jpg)
 ![](https://github.com/REAS/studio/blob/master/images/reas-documentation-2.jpg)

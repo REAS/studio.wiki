@@ -2,12 +2,8 @@ _Draft 16 January 2016_
 
 A line on a square piece of paper.
 
-A one millimeter thick line of a square piece of paper.
+A horizontal line on a square piece of paper.
 
-A one millimeter thick, horizontal line on a square piece of paper.
+A horizontal line on a square piece of paper placed halfway from the top and bottom of the page.
 
-A one millimeter thick, horizontal line on a thirty-centimeter-wide square piece of paper.
-
-A one millimeter thick, horizontal line that starts five centimeters from the distance from the left-edge of the paper and ends at five centimeters from the right edge of the paper, on a thirty-centimeter-wide square piece of paper.
-
-A one millimeter thick, horizontal line placed halfway between the bottom and the top of the paper that starts five centimeters from the left-edge of the paper and ends at five centimeters from the right edge of the paper, on a thirty-centimeter-wide square piece of paper.
+A horizontal line on a square piece of paper placed halfway from the top and bottom of the page that starts and stops at one quarter of the page width from the left and right edges.

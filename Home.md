@@ -1,6 +1,6 @@
 This is a public collection of documents for REAS Studio.
 
-[Installation Guide](https://github.com/REAS/studio/wiki/Installation-Guide)
+[Installation](https://github.com/REAS/studio/wiki/Installation)
 
 [The Work](https://github.com/REAS/studio/wiki/The-Work)
 

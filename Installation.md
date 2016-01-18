@@ -65,7 +65,7 @@ _This is only needed for works that have audio_
 
 Install Supercollider from http://supercollider.github.io/download.html
 * Open Supercollider
-* Click File -> Open startup file
+* Click File &#8594; Open startup file
 * Open the “Supercollider_.txt” file for the application
 * Paste all text from “Supercollider_.txt” in the startup file, then save 
 

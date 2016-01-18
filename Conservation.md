@@ -19,6 +19,7 @@ The only thing in the way of preserving a piece of software-based art is caring 
 [Clipped from Documentation]
 The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work), the software is not important &mdash; the instructions encoded in the source code are the work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints and the source code are the guides to porting the work to new programming languages and hardware platforms.
 
-##### Bibliography  
+##### Bibliography (Not alphabetical yet...)
 - Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
 - Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  
+- McNeill, John. "Art & Media - Software-Based Art Scenario." http://pericles-project.eu/bresources/post/software-based%20art,%20scenario. _Short blog post about software-based art acquisitions since 2003 at the Tate._

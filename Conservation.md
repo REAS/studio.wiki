@@ -17,6 +17,7 @@ Software-based works are among the most archival ever created, but knowledge in 
 - Fino-Radin, Ben. "MoMA’s Digital Art Vault." April 15, 2015. _Post on MoMA/PS1 INSIDE/OUT blog_
 - Hoffmann, Allison K. Software-based Art: Challenges and Strategies for Museum Collections. https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/23522/Hoffmann_washington_0250O_12044.pdf _2013 MA Thesis at the University of Washington._ 
 - Lewis, Kate. "What Does a Media Conservator Do?" March 24, 2015. _Post on MoMA/PS1 INSIDE/OUT blog_
+- Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._
 
 ##### Media
 - Videos from TechFocus III: Caring for Software-based Art. Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/

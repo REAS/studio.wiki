@@ -10,6 +10,8 @@ Conserving a work of visual art made in a traditional medium, such as a fresco, 
 
 In contrast, software-based works are among the most archival ever created, but there are few initiatives to map out the challenges and solutions. Knowledge in this area remains rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues of more essentially physical forms of art created with materials that degrade and change in time. To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
+This work was made for off-the-shelf computers and displays, it has no custom electronics or rarified hardware. 
+
 The only thing in the way of preserving a piece of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned above define a range of options for ensuring the work can be viewed in perpetuity. 
 
 [Clipped from Documentation]

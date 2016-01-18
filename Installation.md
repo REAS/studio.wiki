@@ -48,11 +48,25 @@ Unless otherwise noted in the documentation, turn the Bluetooth off. Open _Bluet
 
 #### Disable Dashboard
 
-To come...
+Disable Dashboard because it can use computer resources. Open the Terminal and type:
+
+`defaults write com.apple.dashboard mcx-disabled -boolean YES`  
+
+To enable it again, open the Terminal the type:
+
+`defaults write com.apple.dashboard mcx-disabled -boolean NO`   
+
 
 #### Disable Spotlight
 
-To come...
+Disable Spotlight because it can use computer resources. Open the Terminal and type:
+
+`sudo mdutil -a -i off`    
+
+To enable it again, open the Terminal the type:
+
+`sudo mdutil -a -i on`     
+
 
 ### Audio using Supercollider
 

@@ -1,5 +1,3 @@
-_Draft 17 January 2016_
-
 ### Hardware
 
 Each work lists a minimum hardware specification in the documentation. Some works require more computing power and more powerful graphic cards than others. In addition to the computer to run the software, it's highly recommending to have a wireless USB mouse and keyboard to make it easy to access the computer while it is installed. The mouse and keyboard can be brought within range of the computer and used to change settings and to manually stop and start the software as needed.

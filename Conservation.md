@@ -22,4 +22,9 @@ The software is provided as one instance of the work, but as mentioned in [The W
 ##### Bibliography (Not alphabetical yet...)
 - Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
 - Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  
-- McNeill, John. "Art & Media - Software-Based Art Scenario." http://pericles-project.eu/bresources/post/software-based%20art,%20scenario. _Short blog post about software-based art acquisitions since 2003 at the Tate._
+- McNeill, John. "Art & Media&mdash;Software-Based Art Scenario." http://pericles-project.eu/bresources/post/software-based%20art,%20scenario. _Short blog post about software-based art acquisitions since 2003 at the Tate._
+- Fino-Radin, Ben. Digital Preservation Practices and the Rhizome Artbase. 2011.  http://media.rhizome.org/artbase/documents/Digital-Preservation-Practices-and-the-Rhizome-ArtBase.pdf _Text written by Fino-Radin while he was Digital Conservator at Rhizome at The New Museum._
+- Hoffmann, Allison K. Software-based Art: Challenges and Strategies for Museum Collections. _2013 MA Thesis at the University of Washington. 
+
+#### Media
+- Videos from TechFocus III: Caring for Software-based Art at the Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/

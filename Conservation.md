@@ -13,10 +13,11 @@ The only thing in the way of preserving a piece of software-based art is caring 
 - Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  
 - McNeill, John. "Art & Media&mdash;Software-Based Art Scenario." http://pericles-project.eu/bresources/post/software-based%20art,%20scenario. _Blog post about software-based art acquisitions since 2003 at the Tate._
 - Fino-Radin, Ben. Digital Preservation Practices and the Rhizome Artbase. 2011.  http://media.rhizome.org/artbase/documents/Digital-Preservation-Practices-and-the-Rhizome-ArtBase.pdf _Text written by Fino-Radin while he was Digital Conservator at Rhizome at The New Museum._
-- Hoffmann, Allison K. Software-based Art: Challenges and Strategies for Museum Collections. _2013 MA Thesis at the University of Washington._ 
+- Hoffmann, Allison K. Software-based Art: Challenges and Strategies for Museum Collections. https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/23522/Hoffmann_washington_0250O_12044.pdf _2013 MA Thesis at the University of Washington._ 
 
 #### Media
 - Videos from TechFocus III: Caring for Software-based Art at the Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/
+- The Smithsonian Interview Project: Questions on Technical Standards in the Care of Time-Based and Digital Art, Ten Insights from Artists and Experts in the Field. July 2014. Produced by the Smithsonian’s Time Based Media and Digital Art Working Group and the Smithsonian Office of Policy and Analysis. http://www.si.edu/content/tbma/documents/SI_TBMA_10_Insights.pdf
 
 //
 

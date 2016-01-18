@@ -19,6 +19,6 @@ The only thing in the way of preserving a piece of software-based art is caring 
 [Clipped from Documentation]
 The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work), the software is not important &mdash; the instructions encoded in the source code are the work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints and the source code are the guides to porting the work to new programming languages and hardware platforms.
 
-**BIBLIOGRAPHY**  
-Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
-Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  
+##### BIBLIOGRAPHY  
+- Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
+- Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  

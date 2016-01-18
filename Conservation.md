@@ -8,7 +8,11 @@ Software-based works are among the most archival ever created, but knowledge in 
 
 [MORE, MORE, MORE]
 
+Since 2003, all of my software has been written with Processing, a widely used and free and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment. The complete source code for Processing is included with the source for each work. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The Processing language is documented online, with each downloaded version of Processing and in a series of publications. I'm the co-author of the comprehensive book Processing: A Programming Handbook for Visual Artists and Designers, published by MIT Press first in 2007, with a second edition published in 2014. 
 
+[MORE, MORE, MORE]
+
+Processing does rely on the Java language, which is admittedly volatile and out of my control. However, Java is one of the most used Programming languages in academia and professionally so there is  
 ##### Bibliography (Not alphabetical yet...)
 - Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
 - Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  

@@ -16,8 +16,9 @@ Software-based works are among the most archival ever created, but knowledge in 
 - Lewis, Kate. "What Does a Media Conservator Do?" March 24, 2015. _Post on MoMA/PS1 INSIDE/OUT blog_
 
 ##### Media
-- Videos from TechFocus III: Caring for Software-based Art at the Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/
-- The Smithsonian Interview Project: Questions on Technical Standards in the Care of Time-Based and Digital Art, Ten Insights from Artists and Experts in the Field. July 2014. Produced by the Smithsonian’s Time Based Media and Digital Art Working Group and the Smithsonian Office of Policy and Analysis. http://www.si.edu/content/tbma/documents/SI_TBMA_10_Insights.pdf
+- Videos from TechFocus III: Caring for Software-based Art. Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/
+- Interviews from The Smithsonian Interview Project: Questions on Technical Standards in the Care of Time-Based and Digital Art, Ten Insights from Artists and Experts in the Field. July 2014. Produced by the Smithsonian’s Time Based Media and Digital Art Working Group and the Smithsonian Office of Policy and Analysis. http://www.si.edu/content/tbma/documents/SI_TBMA_10_Insights.pdf
+- Videos from Technology Experiments In Art: Conserving Software-Based Artworks. National Portrait Gallery and Smithsonian American Art Museum, Donald W. Reynolds Center, Washington, DC. January 17, 2014. http://www.si.edu/tbma/symposiums
 
 ##### Initiatives
 - Time-Based Media Art at the Smithsonian Institution http://www.si.edu/tbma/

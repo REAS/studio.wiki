@@ -1,3 +1,5 @@
+_Draft 17 January 2016_
+
 ### Configure the Computer (OS X 10)
 
 These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
@@ -7,24 +9,19 @@ http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installatio
 
 Unless otherwise noted in the documentation, each work has a specific pixel resolution. Open the _Displays_ options in System Preferences and ensure the pixel resolution is the same as defined for the work.
 
-[Insert image]
-
 #### Disable Screen Saver and Set Desktop
 
-Open _Desktop & Screen Saver_ in System Preferences. In the Desktop settings, select Solid Colors from the Apple folder and select "Solid Gray Pro Ultra Dark". In the Screen Saver settings, set the screen save to "Start After: Never" in the lower-left corner. These settings ensure a clean desktop and avoid a screen saver interrupting the work. 
-
-[Insert image]  
-[Insert image]
+Open _Desktop & Screen Saver_ in System Preferences. In the Desktop settings, select Solid Colors from the Apple folder and select "Solid Gray Pro Ultra Dark". In the Screen Saver settings, set the screen save to "Start After: Never" in the lower-left corner. These settings ensure a clean desktop and avoid a screen saver interrupting the work.
 
 #### Disable Energy Saver
 
-To come...
+Open _Energy Saver_ in System Preferences. Set the "Computer Sleep" and "Display Sleep" options to "Never" for both the Battery and Power Adapter power options. 
 
 #### Schedule Automatically Start Up and Shut Down
 
-To come...
+It's recommending that you have the computer shut down each night and start up each morning to give the computer a rest. Select the times based on the desired schedule for the work to be "on" or "off". To implement the schedule, open _Energy Saver_ in System Preferences and click on the "Schedule..." button in the lower-right corner. Define the "Start up or wake" time and click on the pull-down to select "Shut Down" to set the time the computer will power down.
 
-#### Start Automatically
+#### Open Software at Start Up
 
 To come...
 

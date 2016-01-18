@@ -1,5 +1,13 @@
 _Draft 17 January 2016_
 
+### Hardware
+
+Each software work lists a minimum hardware specification in the documentation. Some works require more computing power and a more powerful graphic card than others. In addition to the computer to run the software, it's highly recommending to have a wireless mouse and keyboard to make it easy to access the computer while it is installed. A good choice at the moment is the "Microsoft Wireless Desktop 800."
+
+### Operation
+
+The software can be manually started by double-clicking on the software icon. Press the 'Esc' key to quit the software. It's highly recommending to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these operations are defined below. 
+
 ### Configure the Computer (OS X 10)
 
 These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
@@ -19,23 +27,23 @@ Open _Energy Saver_ in System Preferences. Set the "Computer Sleep" and "Display
 
 #### Schedule Automatically Start Up and Shut Down
 
-It's recommending that you have the computer shut down each night and start up each morning to give the computer a rest. Select the times based on the desired schedule for the work to be "on" or "off". To implement the schedule, open _Energy Saver_ in System Preferences and click on the "Schedule..." button in the lower-right corner. Define the "Start up or wake" time and click on the pull-down to select "Shut Down" to set the time the computer will power down.
+It's recommending to have the computer shut down each night and start up each morning to give the computer a rest. Select the times based on the desired schedule for the work to be "on" or "off". To implement the schedule, open _Energy Saver_ in System Preferences and click on the "Schedule..." button in the lower-right corner. Define the "Start up or wake" time and click on the pull-down to select "Shut Down" to set the time the computer will power down.
 
 #### Open Software at Start Up
 
-To come...
+Open _Users & Groups_ in System Preferences. Enter the Login Items and remove anything in the list by selecting it and then clicking on the "minus" button below. After the list is empty, add the software to the list by clicking on the "plus" button, navigating to the software and selecting it, then clicking on "Add". Restart the computer to make sure it works. 
 
 #### Login Options
 
-To come...
+Open _Users & Groups_ in System Preferences. Click on "Login Items" in the left column. If all of the options are grayed out, click the lock in the lower-left corner to make changes possible. (The password is needed to make this change.) Change the "Automatic Login" pulldown option to the User account on the computer that has access to the software.
 
 #### Disable Network
 
-To come...
+Unless otherwise noted in the documentation, turn the Wi-Fi off. Open _Network_ in System Preferences and click on the "Turn Wi-Fi Off" button.
 
 #### Disable Bluetooth
 
-To come...
+Unless otherwise noted in the documentation, turn the Bluetooth off. Open _Bluetooth_ in System Preferences and click on the "Turn Bluetooth off" button. Additionally, 
 
 #### Disable Universal Access
 

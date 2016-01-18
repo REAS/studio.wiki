@@ -21,8 +21,10 @@ Software-based works are among the most archival ever created, but knowledge in 
 - Videos from Technology Experiments In Art: Conserving Software-Based Artworks. National Portrait Gallery and Smithsonian American Art Museum, Donald W. Reynolds Center, Washington, DC. January 17, 2014. http://www.si.edu/tbma/symposiums
 
 ##### Initiatives
+- Rhizome's Digital Preservation and Digital Conservation Program http://rhizome.org/
 - Time-Based Media Art at the Smithsonian Institution http://www.si.edu/tbma/
 - Matters in Media Art, a collaboration between the New Art Trust (NAT), the Museum of Modern Art (MoMA), the San Francisco Museum of Modern Art (SFMOMA) and Tate http://www.tate.org.uk/about/projects/matters-media-art
+- Rose Goldsen Archive of New Media Art at Cornell University http://goldsen.library.cornell.edu/
 
 //
 

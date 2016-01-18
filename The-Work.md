@@ -1,6 +1,8 @@
 _Draft 17 January 2016_
 
-The work appears to be software, or maybe the source code for the software, but it's not. The work is more fundamental &mdash; it's a set of instructions that defines a system. These instructions exist only to realize visual or audiovisual information, but from the point of view of creating the work and of conservation, the most important aspect of the work is the information encoded in the instructions.
+The work is continuous and constantly changing. At each moment, it's different than ever before. This is in contrast to a work such as a drawing or painting that is largely fixed in time. It's in contrast to a work in film or video that is in constant motion, but has a beginning and an end. The work is most like a performance or kinetic sculpture that is free to follow variable and unexpected paths. 
+
+In digging deeper, the work appears to be software, or maybe the source code for the software, but it's not. The work is more fundamental &mdash; it's a set of instructions that defines a system. These instructions exist only to realize visual or audiovisual information, but from the point of view of creating the work and of conservation, the most important aspect of the work is the information encoded in the instructions.
 
 The system is sometimes defined in English, but it's most often defined in source code. There's nothing authentic or precious about the specific source code notation of the work; the instructions can be clearly defined in a number of notation systems. The notation is essential to the work because it clearly codifies it, but the notation is not the work. The software _application_ or _executable_ that is a compiled version of the notation is also essential for experiencing the work, but it's also not the work.
 

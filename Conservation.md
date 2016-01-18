@@ -1,23 +1,13 @@
 _Draft 15 January 2016_
+_Extremely rough and incomplete draft 18 January 2016_
 
-While this document is in development, please see ["Best practices for conservation of media art"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
+This is a text about conserving software-based artworks, but it's important to say is that I'm not a professional art conservator &mdash; I'm an artist who has been exhibiting software works about twenty years, depending on where we start. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through experts texts on the subject, and opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. This document is focused on my own work &mdash; which occupies one narrow category within the larger field of conservation, but it also introduces some of the general issues on the topic as I understand them. For a larger view on conservation from the point of view of an artist, please see the excellent ["Best practices for conservation of media art"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
 
-//
-
-_Notes to be developed in the future:_
-
-This is a text about conserving software-based artworks, but it's important to say is that I'm not a professional art conservator &mdash; I'm an artist who has been exhibiting software works about twenty years, depending on where we start. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through texts on the subject, and opinions and technical information gained through various emails with conservators, galleries, and institutions. This document is focused on my own work &mdash; which occupies one narrow category within the larger field of conservation.
-
-Conserving a work of visual art made in a traditional medium, such as a fresco, is difficult but it's a challenge that has been institutionalized. Professionals are trained to negotiate the difficulty while knowledge of specific conservation techniques are well documented. Conserving newer media like photography and film is also a difficult talk, but again, it's a cultural priority that is now embedded in well-established institutions.
-
-In contrast, software-based works are among the most archival ever created, but there are few initiatives to map out the challenges and solutions. Knowledge in this area remains rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues of more essentially physical forms of art created with materials that degrade and change in time. To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
+Software-based works are among the most archival ever created, but knowledge in this area remains rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues of more essentially physical forms of art created with materials that degrade and change in time. To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 This work was made for off-the-shelf computers and displays, it has no custom electronics or rarified hardware. 
 
 The only thing in the way of preserving a piece of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned above define a range of options for ensuring the work can be viewed in perpetuity. 
-
-[Clipped from Documentation]
-The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work), the software is not important &mdash; the instructions encoded in the source code are the work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints and the source code are the guides to porting the work to new programming languages and hardware platforms.
 
 ##### Bibliography (Not alphabetical yet...)
 - Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
@@ -28,3 +18,11 @@ The software is provided as one instance of the work, but as mentioned in [The W
 
 #### Media
 - Videos from TechFocus III: Caring for Software-based Art at the Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/
+
+//
+
+[Clipped from Documentation]
+The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work), the software is not important &mdash; the instructions encoded in the source code are the work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints and the source code are the guides to porting the work to new programming languages and hardware platforms.
+
+[Cut from above]
+Conserving a work of visual art made in a traditional medium, such as a fresco, is difficult but it's a challenge that has been institutionalized. Professionals are trained to negotiate the difficulty while knowledge of specific conservation techniques are well documented. Conserving newer media like photography and film is also a difficult talk, but again, it's a cultural priority that is now embedded in well-established institutions.

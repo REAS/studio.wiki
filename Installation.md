@@ -2,11 +2,13 @@ _Draft 17 January 2016_
 
 ### Hardware
 
-Each software work lists a minimum hardware specification in the documentation. Some works require more computing power and a more powerful graphic card than others. In addition to the computer to run the software, it's highly recommending to have a wireless mouse and keyboard to make it easy to access the computer while it is installed. A good choice at the moment is the "Microsoft Wireless Desktop 800."
+Each work lists a minimum hardware specification in the documentation. Some works require more computing power and a more powerful graphic card than others. In addition to the computer to run the software, it's highly recommending to have a wireless USB mouse and keyboard to make it easy to access the computer while it is installed.
 
 ### Operation
 
-The software can be manually started by double-clicking on the software icon. Press the 'Esc' key to quit the software. It's highly recommending to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these operations are defined below. 
+The software can be manually started by double-clicking on the software icon. Press the 'Esc' key to quit the software. 
+
+The computer needs to configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these operations are defined below. 
 
 ### Configure the Computer (OS X 10)
 

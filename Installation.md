@@ -8,7 +8,7 @@ Each work lists a minimum hardware specification in the documentation. Some work
 
 The software can be manually started by double-clicking on the software icon. Press the 'Esc' key to quit the software. 
 
-The computer needs to configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these operations are defined below. 
+The computer needs to configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these settings are defined below. 
 
 ### Configure the Computer (OS X 10)
 
@@ -45,11 +45,7 @@ Unless otherwise noted in the documentation, turn the Wi-Fi off. Open _Network_ 
 
 #### Disable Bluetooth
 
-Unless otherwise noted in the documentation, turn the Bluetooth off. Open _Bluetooth_ in System Preferences and click on the "Turn Bluetooth off" button. Additionally, 
-
-#### Disable Universal Access
-
-To come...
+Unless otherwise noted in the documentation, turn the Bluetooth off. Open _Bluetooth_ in System Preferences and click on the "Turn Bluetooth off" button. Additionally, click on the Advanced button and make sure the three advanced options are all turned off. Make sure the check boxes are off for "Open Bluetooth Setup Assistant at startup if no keyboard is detected", "Open Bluetooth Setup Assistant at startup if no mouse or trackpad is detected", and "Allow Bluetooth devices to wake this computer". 
 
 #### Disable Dashboard
 
@@ -59,9 +55,9 @@ To come...
 
 To come...
 
-### Audio
+### Audio using Supercollider
 
-_This is only needed for works that have audio_
+_This is only needed for works that have an audio component that utilizes Supercollider_
 
 Install Supercollider from http://supercollider.github.io/download.html
 * Open Supercollider
@@ -80,7 +76,7 @@ Be sure to add both the application and Supercollider in the “Automatically St
 
 ![Login Items](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-login.png)
 
-### Troubleshooting Audio 
+### Troubleshooting Supercollider Audio 
 
 If sound is not running, check the Supercollider window. If you see this error: 
 

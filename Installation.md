@@ -72,7 +72,7 @@ Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloa
 ![Sound Input](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-input.png)
 ![Sound Output](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-output.png)
 
-Be sure to add both the application and Supercollider in the “Automatically Start Your Application” instructions. 
+Be sure to add both the application and Supercollider in the “Open Software at Start Up” instructions. 
 
 ![Login Items](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-login.png)
 
@@ -80,9 +80,11 @@ Be sure to add both the application and Supercollider in the “Automatically St
 
 If sound is not running, check the Supercollider window. If you see this error: 
 
-`input and output sample rates do not match. 44100 != 48000`    
-`could not initialize audio.`  
-`ERROR: server failed to start `
+```
+input and output sample rates do not match. 44100 != 48000    
+could not initialize audio.  
+ERROR: server failed to start  
+```
 
 Open Audio MIDI settings and make sure both Soundflower and Built-in Output are set to 48000.0 Hz. 
 

@@ -1,15 +1,20 @@
 ### Configure the Computer (OS X 10)
 
-This guide was adapted from these excellent, comprehensive instructions from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
+These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
 
 #### Display
 
-To come...
+Unless otherwise noted in the documentation, each work has a specific pixel resolution. Open the _Displays_ options in System Preferences and ensure the pixel resolution is the same as defined for the work.
 
-#### Disable Screen Saver
+[Insert image]
 
-To come...
+#### Disable Screen Saver and Set Desktop
+
+Open _Desktop & Screen Saver_ in System Preferences. In the Desktop settings, select Solid Colors from the Apple folder and select "Solid Gray Pro Ultra Dark". In the Screen Saver settings, set the screen save to "Start After: Never" in the lower-left corner. These settings ensure a clean desktop and avoid a screen saver interrupting the work. 
+
+[Insert image]  
+[Insert image]
 
 #### Disable Energy Saver
 

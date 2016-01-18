@@ -8,9 +8,9 @@ Software-based works are among the most archival ever created, but knowledge in 
 
 [MORE, MORE, MORE]
 
-Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The Processing language is documented online, with each downloaded version of Processing and in a series of publications. I'm the co-author of the comprehensive book Processing: A Programming Handbook for Visual Artists and Designers, published by MIT Press first in 2007, with a second edition published in 2014.
+Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014.
 
-When a work is acquired, the complete source code for Processing is included with the source code.  
+When a work is acquired, the complete source code for Processing is included with the source code for the work.  
 
 Processing does rely on the Java language, which is admittedly volatile and out of my control. However, Java is one of the most used Programming languages in academia and professionally so there is 
 

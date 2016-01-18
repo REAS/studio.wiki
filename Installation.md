@@ -15,7 +15,7 @@ The computer needs to configured to avoid pop-up messages and alerts. It's also 
 These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
 http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
 
-**Display**  
+##### Display 
 
 Unless otherwise noted in the documentation, each work has a specific pixel resolution. Open the _Displays_ options in System Preferences and ensure the pixel resolution is the same as defined for the work.
 

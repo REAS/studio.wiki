@@ -12,8 +12,8 @@ The computer needs to configured to avoid pop-up messages and alerts. It's also 
 
 ### Configure the Computer (OS X 10)
 
-These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
-http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations
+_These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
+http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations_
 
 #### Display 
 

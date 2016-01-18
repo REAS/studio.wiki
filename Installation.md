@@ -2,18 +2,17 @@ _Draft 17 January 2016_
 
 ### Hardware
 
-Each work lists a minimum hardware specification in the documentation. Some works require more computing power and a more powerful graphic card than others. In addition to the computer to run the software, it's highly recommending to have a wireless USB mouse and keyboard to make it easy to access the computer while it is installed.
+Each work lists a minimum hardware specification in the documentation. Some works require more computing power and more powerful graphic cards than others. In addition to the computer to run the software, it's highly recommending to have a wireless USB mouse and keyboard to make it easy to access the computer while it is installed. The mouse and keyboard can be brought within range of the computer and used to change settings and to manually stop and start the software as needed.
 
 ### Operation
 
-The software can be manually started by double-clicking on the software icon. Press the 'Esc' key to quit the software. 
+The software can be manually started by double-clicking on its icon. Press the 'Esc' key to quit the software. 
 
-The computer needs to configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these settings are defined below. 
+The computer needs to be configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these settings are defined below. 
 
 ### Configure the Computer (OS X 10)
 
-_These OS X instructions were adapted from an excellent list from Jan Vantomme ([@vormplus](https://github.com/vormplus)):
-http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations_
+_These OS X instructions were adapted from an [excellent list from Jan Vantomme](http://vormplus.be/blog/article/configuring-mac-os-x-for-interactive-installations)  ([@vormplus](https://github.com/vormplus))_
 
 #### Display 
 

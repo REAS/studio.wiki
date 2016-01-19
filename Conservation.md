@@ -12,6 +12,10 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 [MORE, MORE, MORE]
 
+#### Concision
+
+Most of my work is technically simple &mdash it's a few hundred lines of source code or shorter that is displayed on an off-the-shelf screen or a carefully placed projector. The physical installation in the space must be meticulous, but the software is relatively short in length. There are exceptions such the _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/). This software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
+
 #### Processing...
 
 Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of source code for my software-based work. These resources will allow for my source code to be legible far into the future.

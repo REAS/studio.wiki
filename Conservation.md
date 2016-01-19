@@ -12,9 +12,9 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 [MORE, MORE, MORE]
 
-#### Free Software
+#### Free Software [This section is too rough, needs more research and work]
 
-_Free software_, where _free_ refers to _freedom_, is the foundation of software-based art conservation. The often used term _open source_ means something similar, but that's a topic for another text. The acronym FOSS (free, open source software) is used as a compromise. The politics are important, but pragmatically, both free and open source software as well as open standards, are essential for maintaining a work over a long period of time. When you've been at this a long time, you hear horrifying stories from colleagues who have used proprietary software in their work. A company will discontinue a software product or a company will disappear completely. Over time, aging software tools will no longer run as the technologies surrounding them more forward. Of course open source software projects also discontinue development, but the open source community is more robust and flexible than failed or discontinued proprietary software. Proprietary (of closed source) software is the enemy of conservation &mdash; it's a black box that cannot be opened.
+_Free software_, where the work _free_ refers to _freedom_, is the foundation of software-based art conservation. The often used term _open source_ means something similar, but that's a topic for another text. The acronym FOSS (free, open source software) is used as a compromise. The politics are important, but pragmatically, both free and open source software as well as open standards, are essential for maintaining a work over a long period of time. When you've been at this a long time, you hear horrifying stories from colleagues who have used proprietary software in their work. A company will discontinue a software product or a company will disappear completely. Over time, aging software tools will no longer run as the technologies surrounding them more forward. Of course open source software projects also discontinue development, but the open source community is more robust and flexible than failed or discontinued proprietary software. Proprietary (of closed source) software is the enemy of conservation &mdash; it's a black box that cannot be opened.
 
 #### Processing...
 

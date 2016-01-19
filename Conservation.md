@@ -27,18 +27,18 @@ When a work is acquired, the complete source code for Processing is included alo
 Despite my use of Processing, a good choice for conservation for the reasons stated above, my software-based works are not dependent on Processing. The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work) text, the software is not important &mdash; the instructions encoded in the source code are the core work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints (see the [Documentation](https://github.com/REAS/studio/wiki/Documentation) text) and the source code are the guides to emulating the work or to migrate it to new programming languages and hardware platforms. My works can be implemented in a range of different contemporary programming languages and environments and will be able to be either emulated or migrated to other languages and programming environments in the future. As an example, at the time of this writing in 2016, much of my work can be encoded in C++ or JavaScript. In fact, my work was mostly written in C++ prior to the development of Processing.
 
 [MORE]
- 
-#### Min/max
 
-The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector. The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
+#### The Software is only the Software
 
 [MORE]
 
-#### Notes on Emulation
+The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
 
-For the uninitiated, software emulation is... 
+#### Min/max
 
+It's obvious to say that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is so little understanding around software that many people see only the disadvantages. The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector.
 
+[MORE]
 
 ##### Bibliography
 - Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._ 
@@ -63,10 +63,14 @@ For the uninitiated, software emulation is...
 - Rose Goldsen Archive of New Media Art at Cornell University http://goldsen.library.cornell.edu/
 - Library of Congress Digital Preservation http://blogs.loc.gov/digitalpreservation/
 
-//
+---
 
-[Clipped from Documentation]
-The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work), the software is not important &mdash; the instructions encoded in the source code are the work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints and the source code are the guides to porting the work to new programming languages and hardware platforms.
+#### Notes on Emulation
+
+For the uninitiated, software emulation is... 
+
+
+//
 
 [Cut from above]
 Conserving a work of visual art made in a traditional medium, such as a fresco, is difficult but it's a challenge that has been institutionalized. Professionals are trained to negotiate the difficulty while knowledge of specific conservation techniques are well documented. Conserving newer media like photography and film is also a difficult talk, but again, it's a cultural priority that is now embedded in well-established institutions.

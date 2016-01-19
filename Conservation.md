@@ -10,31 +10,29 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 [MORE, MORE, MORE]
 
-Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of source code for my software-based work.
+Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of source code for my software-based work. These resources will allow for my source code to be legible far into the future.
 
-When a work is acquired, the complete source code for Processing is included with the source code for the work. [MORE]  
+When a work is acquired, the complete source code for Processing is included along with the source code for the work. The source code for Processing is public and open source. Processing does rely on Java, which is admittedly volatile and out of our control. However, Java is one of the most used Programming languages in academia and professionally so there are many reasons to believe the language will continue to be used and there will be expertise surrounding it for decades to come.
 
-Processing does rely on the Java language, which is admittedly volatile and out of my control. However, Java is one of the most used Programming languages in academia and professionally so there is... [MORE]
-
-Despite my reliance on Processing, a good choice for conservation for the reasons stated above in my opinion, my software-based work is not dependent on Processing. I consider the work to be a set of fundamental instructions that define a system, rather than a specific implementation of that system in source code. Please see [https://github.com/REAS/studio/wiki/The-Work](The Work) for more on this distinction. My works can be implemented in a range of different contemporary programming languages and environments and will be able to be emulated or migrated to other languages and programming environments in the future. 
-
-
+Despite my use of Processing, a good choice for conservation for the reasons stated above, my software-based works are not dependent on Processing. The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work), the software is not important &mdash; the instructions encoded in the source code are the work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints and the source code are the guides to porting the work to new programming languages and hardware platforms. My works can be implemented in a range of different contemporary programming languages and environments and will be able to be either emulated or migrated to other languages and programming environments in the future. As an example, at the time of this writing in 2016, much of my work can be encoded in C++ or JavaScript. In fact, my work was mostly written in C++ prior to the development of Processing.
 
 [MORE, MORE, MORE]
  
-##### Bibliography (Not alphabetical yet...)
-- Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014.  
-- Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  
-- McNeill, John. "Art & Media&mdash;Software-Based Art Scenario." http://pericles-project.eu/bresources/post/software-based%20art,%20scenario. _Blog post about software-based art acquisitions since 2003 at the Tate._
+
+##### Bibliography
+- Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._ 
 - Fino-Radin, Ben. Digital Preservation Practices and the Rhizome Artbase. 2011.  http://media.rhizome.org/artbase/documents/Digital-Preservation-Practices-and-the-Rhizome-ArtBase.pdf _Text written by Fino-Radin while he was Digital Conservator at Rhizome at The New Museum._
 - Fino-Radin, Ben. "MoMA’s Digital Art Vault." April 15, 2015. _Post on MoMA/PS1 INSIDE/OUT blog_
+- Graham, Beryl, ed. New Collecting: Exhibiting and Audiences after New Media Art. Ashgate, 2014.  
 - Hoffmann, Allison K. Software-based Art: Challenges and Strategies for Museum Collections. https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/23522/Hoffmann_washington_0250O_12044.pdf _2013 MA Thesis at the University of Washington._ 
 - Lewis, Kate. "What Does a Media Conservator Do?" March 24, 2015. _Post on MoMA/PS1 INSIDE/OUT blog_
-- Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._
+- McNeill, John. "Art & Media&mdash;Software-Based Art Scenario." http://pericles-project.eu/bresources/post/software-based%20art,%20scenario. _Blog post about software-based art acquisitions since 2003 at the Tate._
+- Rinehart, Richard and Jon Ippolito. Re-Collection: Art, New Media, and Social Memory. The MIT Press, 2014. 
+
 
 ##### Media
-- Videos from TechFocus III: Caring for Software-based Art. Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/
 - Interviews from The Smithsonian Interview Project: Questions on Technical Standards in the Care of Time-Based and Digital Art, Ten Insights from Artists and Experts in the Field. July 2014. Produced by the Smithsonian’s Time Based Media and Digital Art Working Group and the Smithsonian Office of Policy and Analysis. http://www.si.edu/content/tbma/documents/SI_TBMA_10_Insights.pdf
+- Videos from TechFocus III: Caring for Software-based Art. Solomon R. Guggenheim Museum, New York. September 25-26, 2015. http://resources.conservation-us.org/techfocus/techfocus-iii-caring-for-computer-based-art-software-tw/
 - Videos from Technology Experiments In Art: Conserving Software-Based Artworks. National Portrait Gallery and Smithsonian American Art Museum, Donald W. Reynolds Center, Washington, DC. January 17, 2014. http://www.si.edu/tbma/symposiums
 
 ##### Initiatives

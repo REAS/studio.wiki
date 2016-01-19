@@ -4,6 +4,8 @@ This is a text about conserving software-based artworks, but it's important to s
 
 This document is focused on my own work, which occupies one narrow category within the larger field of conservation, but it also introduces some of the general issues on the topic as I understand them in order to put my own software-based works in context. For a larger view of media art conservation from the point of view of an artist, please see the excellent ["Best practices for conservation of media art"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
 
+#### Software-based Art
+
 Software-based works are among the most archival ever created, but knowledge in this area is currently rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. [MORE]
 
 To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]

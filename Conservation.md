@@ -10,11 +10,15 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 [MORE, MORE, MORE]
 
-Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014.
+Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of source code for my software-based work.
 
-When a work is acquired, the complete source code for Processing is included with the source code for the work.  
+When a work is acquired, the complete source code for Processing is included with the source code for the work. [MORE]  
 
-Processing does rely on the Java language, which is admittedly volatile and out of my control. However, Java is one of the most used Programming languages in academia and professionally so there is 
+Processing does rely on the Java language, which is admittedly volatile and out of my control. However, Java is one of the most used Programming languages in academia and professionally so there is... [MORE]
+
+Despite my reliance on Processing, a good choice for conservation for the reasons stated above in my opinion, my software-based work is not dependent on Processing. I consider the work to be a set of fundamental instructions that define a system, rather than a specific implementation of that system in source code. Please see [https://github.com/REAS/studio/wiki/The-Work](The Work) for more on this distinction. My works can be implemented in a range of different contemporary programming languages and environments and will be able to be emulated or migrated to other languages and programming environments in the future. 
+
+
 
 [MORE, MORE, MORE]
  

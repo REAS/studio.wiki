@@ -32,11 +32,12 @@ Despite my use of Processing, a good choice for conservation for the reasons sta
 
 #### The Software is only the Software
 
+If a software-based work is created for a web browser, a phone, a tablet, or a gaming platform the work doesn't have specifications for its installation. The majority of my work, however, requires a careful physical installation of the computer as well as the screen of projector. The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
+
 The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector.
 
 [MORE]
 
-The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
 
 #### Min/Max
 

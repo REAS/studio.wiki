@@ -73,10 +73,18 @@ The software components of my work created to date are minimal &mdash; they are 
 
 #### Notes on Emulation
 
-For the uninitiated, software emulation is... 
+_I don't have a good spot for this, but I feel it's important and interesting for a general audience_
 
+Frodo / Commodore 64  
+Sheepshaver / PowerPC    
+Boxer / DOS  
+Stella / Atari 2600  
 
-//
+http://www.myabandonware.com/
+
+---
+
+_Text scraps from the writing process_
 
 [Cut from above]
 Conserving a work of visual art made in a traditional medium, such as a fresco, is difficult but it's a challenge that has been institutionalized. Professionals are trained to negotiate the difficulty while knowledge of specific conservation techniques are well documented. Conserving newer media like photography and film is also a difficult talk, but again, it's a cultural priority that is now embedded in well-established institutions.

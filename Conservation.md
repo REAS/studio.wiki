@@ -10,6 +10,8 @@ Software-based works are among the most archival ever created, but knowledge in 
 
 To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
+Open source and open standards... [MORE] When you've been at this a long time, you hear horrifying stories from colleagues who have used proprietary software in their work. A company will discontinue a software product or a company will disappear and over time, the aging tools will no longer run as the technologies surrounding it more forward. Of course open source software projects also discontinue development, but the open source community is more robust and flexible than failed or discontinued proprietary software. Proprietary software is the enemy of conservation &mdash; it's a black box that cannot be opened.
+
 [MORE, MORE, MORE]
 
 #### Concision

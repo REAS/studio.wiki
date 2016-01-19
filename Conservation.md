@@ -10,19 +10,15 @@ Software-based works are among the most archival ever created, but knowledge in 
 
 To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
-Open source and open standards... [MORE] When you've been at this a long time, you hear horrifying stories from colleagues who have used proprietary software in their work. A company will discontinue a software product or a company will disappear and over time, the aging tools will no longer run as the technologies surrounding it more forward. Of course open source software projects also discontinue development, but the open source community is more robust and flexible than failed or discontinued proprietary software. Proprietary software is the enemy of conservation &mdash; it's a black box that cannot be opened.
-
 [MORE, MORE, MORE]
 
-#### Concision
+#### Free Software
 
-The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector. The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
-
-[MORE]
+Open source and open standards... [MORE] When you've been at this a long time, you hear horrifying stories from colleagues who have used proprietary software in their work. A company will discontinue a software product or a company will disappear and over time, the aging tools will no longer run as the technologies surrounding it more forward. Of course open source software projects also discontinue development, but the open source community is more robust and flexible than failed or discontinued proprietary software. Proprietary software is the enemy of conservation &mdash; it's a black box that cannot be opened.
 
 #### Processing...
 
-Since 2003, all of my software has been written with Processing, a widely used, free, and open source programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of source code for my software-based work. These resources will allow for my source code to be legible far into the future.
+Since 2003, all of my software has been written with Processing, a widely used FOSS programming platform for the visual arts. As the co-creator of Processing (with Ben Fry), I am involved with decisions about the future of the language and we are committed to maintaining it. We founded the Processing Foundation, a 501(c)(3) organization, in 2012 to confirm this commitment and to build an infrastructure for its preservation. Software written with Processing is essentially cross platform. It can be compiled to run on Mac, Windows, and Linux operating systems. The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of source code for my software-based work. These resources will allow for my source code to be legible far into the future.
 
 When a work is acquired, the complete source code for Processing is included along with the source code for the work. The source code for Processing is public and open source. Processing does rely on Java, which is admittedly volatile and out of our control. However, Java is one of the most used Programming languages in academia and professionally so there are many reasons to believe the language will continue to be used and there will be expertise surrounding it for decades to come.
 
@@ -32,6 +28,11 @@ Despite my use of Processing, a good choice for conservation for the reasons sta
 
 [MORE]
  
+#### Concision
+
+The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector. The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
+
+[MORE]
 
 ##### Bibliography
 - Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._ 

@@ -14,7 +14,7 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 #### Concision
 
-Most of my work is technically simple &mdash it's a few hundred lines of source code or shorter that is displayed on an off-the-shelf screen or a carefully placed projector. The physical installation in the space must be meticulous, but the software is relatively short in length. There are exceptions such the _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/). This software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
+Most of my work is technically simple &mdash; it's a few hundred lines of source code (or shorter) that is displayed on an off-the-shelf screen or a carefully placed projector. The physical installation in the space must be meticulous, but the software is relatively short in length. There are exceptions such the _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/). This software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
 
 #### Processing...
 

@@ -1,6 +1,6 @@
 _Extremely rough and incomplete draft 18 January 2016_
 
-[Note: I feel this document has shifted toward and uncomfortable mix of person and general statements about software-based art conservation. I'll re-evaluate it.]
+[Note: I feel this document has shifted toward and uncomfortable mix of personal and general statements about software-based art conservation. I'll re-evaluate it.]
 
 This is a text about conserving software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software works about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through experts' texts on the subject, and opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
 

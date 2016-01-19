@@ -28,11 +28,17 @@ Despite my use of Processing, a good choice for conservation for the reasons sta
 
 [MORE]
  
-#### Concision
+#### Min/max
 
 The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector. The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
 
 [MORE]
+
+#### Notes on Emulation
+
+For the uninitiated, software emulation is... 
+
+
 
 ##### Bibliography
 - Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._ 

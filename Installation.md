@@ -4,9 +4,7 @@ Each work lists a minimum hardware specification in the documentation. Some work
 
 ### Operation
 
-The software can be manually started by double-clicking on its icon. Press the 'Esc' key to quit the software. 
-
-The computer needs to be configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these settings are defined below. 
+The software can be manually started by double-clicking on its icon. Press the 'Esc' key to quit the software. The computer needs to be configured to avoid pop-up messages and alerts. It's also highly recommended to schedule the computer to start up and shut down each day and to launch the software when the computer starts. The instructions for these settings are defined below. 
 
 ### Configure the Computer (OS X 10)
 

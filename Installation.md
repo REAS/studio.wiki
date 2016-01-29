@@ -66,7 +66,7 @@ To enable it again, open the Terminal the type:
 
 ### Audio using SuperCollider
 
-_This is only needed for works that have an audio component that utilizes SuperCollider_
+_This is only needed for Works that have an audio component that utilizes SuperCollider. This is referenced in the documentation for each work._
 
 Install SuperCollider from http://supercollider.github.io/download.html
 * Open SuperCollider
@@ -74,16 +74,20 @@ Install SuperCollider from http://supercollider.github.io/download.html
 * Open the “SuperCollider_[WorkTitle].txt” file for the application
 * Paste all text from “SuperCollider_[WorkTitle].txt” in the startup file, then save 
 
+Be sure to add both the application and SuperCollider in the “Open Software at Start Up” instructions. 
+
+![Login Items](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-login.png)
+
+### Soundflower
+
+_Some audio Works require Soundflower to route the audio correctly. This is referenced in the documentation for each work._
+
 Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
 * Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 
 * Make sure the Built-in Output volume of the computer is muted 
 
 ![Sound Input](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-input.png)
 ![Sound Output](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-output.png)
-
-Be sure to add both the application and SuperCollider in the “Open Software at Start Up” instructions. 
-
-![Login Items](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-login.png)
 
 ### Troubleshooting SuperCollider Audio 
 

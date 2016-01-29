@@ -66,7 +66,7 @@ To enable it again, open the Terminal the type:
 
 ### Audio using SuperCollider
 
-_This is only needed for Works that have an audio component that utilizes SuperCollider. This is referenced in the documentation for each work._
+_This is only needed for works that have an audio component that utilizes SuperCollider. This is referenced in the documentation for each work._
 
 Install SuperCollider from http://supercollider.github.io/download.html
 * Open SuperCollider
@@ -80,7 +80,7 @@ Be sure to add both the application and SuperCollider in the “Open Software at
 
 ### Soundflower
 
-_Some audio Works require Soundflower to route the audio correctly. This is referenced in the documentation for each work._
+_Some works require Soundflower to route the sound correctly. This is referenced in the documentation for each work._
 
 Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
 * Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 

@@ -8,7 +8,7 @@ This document is focused on my own work, which occupies one narrow category with
 
 #### Software-based Art
 
-Software-based works are among the most archival ever created, but knowledge in this area is currently rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. [MORE]
+Software-based works are among the most archival media in the visual arts, but knowledge in this area is currently rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. [MORE]
 
 To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 

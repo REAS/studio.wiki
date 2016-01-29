@@ -64,15 +64,15 @@ To enable it again, open the Terminal the type:
 `sudo mdutil -a -i on`     
 
 
-### Audio using Supercollider
+### Audio using SuperCollider
 
-_This is only needed for works that have an audio component that utilizes Supercollider_
+_This is only needed for works that have an audio component that utilizes SuperCollider_
 
-Install Supercollider from http://supercollider.github.io/download.html
-* Open Supercollider
+Install SuperCollider from http://supercollider.github.io/download.html
+* Open SuperCollider
 * Click File &#8594; Open startup file
-* Open the “Supercollider_[WorkTitle].txt” file for the application
-* Paste all text from “Supercollider_[WorkTitle].txt” in the startup file, then save 
+* Open the “SuperCollider_[WorkTitle].txt” file for the application
+* Paste all text from “SuperCollider_[WorkTitle].txt” in the startup file, then save 
 
 Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
 * Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 
@@ -81,13 +81,13 @@ Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloa
 ![Sound Input](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-input.png)
 ![Sound Output](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-output.png)
 
-Be sure to add both the application and Supercollider in the “Open Software at Start Up” instructions. 
+Be sure to add both the application and SuperCollider in the “Open Software at Start Up” instructions. 
 
 ![Login Items](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-login.png)
 
-### Troubleshooting Supercollider Audio 
+### Troubleshooting SuperCollider Audio 
 
-If sound is not running, check the Supercollider window. If you see this error: 
+If sound is not running, check the SuperCollider window. If you see this error: 
 
 ```
 input and output sample rates do not match. 44100 != 48000    
@@ -99,10 +99,10 @@ Open Audio MIDI settings and make sure both Soundflower and Built-in Output are 
 
 ![Audio Devices](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-audio-devices.png)
 
-To change the volume, do not use the computer’s built-in output volume. Instead, open the Supercollider file and find the line of code that reads: 
+To change the volume, do not use the computer’s built-in output volume. Instead, open the SuperCollider file and find the line of code that reads: 
 
 `s.volume.volume=10;`
 
 Change the value of 10 to a higher or lower number depending on whether you want the piece to be louder or quieter. After entering a number, highlight only this line and press command+enter. 
 
-![Supercollider Volume](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-supercollider-volume.png)
+![SuperCollider Volume](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-supercollider-volume.png)

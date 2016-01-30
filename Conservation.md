@@ -71,7 +71,7 @@ The software components of my work created to date are minimal &mdash; they are 
 - Matters in Media Art, a collaboration between the New Art Trust (NAT), the Museum of Modern Art (MoMA), the San Francisco Museum of Modern Art (SFMOMA) and Tate http://www.tate.org.uk/about/projects/matters-media-art
 - Rose Goldsen Archive of New Media Art at Cornell University http://goldsen.library.cornell.edu/
 - Library of Congress Digital Preservation http://blogs.loc.gov/digitalpreservation/
-- American Institute for Conservation Electronic Media Group http://cool.conservation-us.org/coolaic/sg/emg/library/index.html
+- American Institute for Conservation Electronic Media Group (AIC EMG) http://cool.conservation-us.org/coolaic/sg/emg/library/index.html
 
 ---
 

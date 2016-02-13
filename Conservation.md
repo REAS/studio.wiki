@@ -32,20 +32,17 @@ Despite my use of Processing, a good choice for conservation for the reasons sta
 
 [MORE]
 
-#### The Software is only the Software
+#### Installing Software
 
-If a software-based work is created for a web browser, a phone, a tablet, or a gaming platform the work doesn't have installation specifications; it's viewed through those devices. The majority of my work, however, requires a careful physical installation of the computer as well as a screen or projector. The physical installation in the space must be meticulous and is therefore challenging in a more traditional way. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure and the larger project requires a time consuming and precise physical setup. 
-
-[MORE]
-
+If a software-based work is created for a web browser, a phone, a tablet, or a gaming platform that work doesn't have installation specifications; it's viewed through those devices. The majority of my work, however, requires a careful physical installation that includes a screen or projector and hiding wires and a computer. The physical installation in the space must be meticulous and it is therefore challenging. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure. Mounting the projectors, concealing the wiring, and then calibrating the software to match the architecture is exacting and challenging work. [KTTV...] 
 
 #### Min/Max
 
-It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. It's painful to read that this lack of understanding might be preventing software-based works from being collected[citation] and from entering public institutions, therefore excluding these works from the historical record. For artists who emerged working with software as a native medium, missing institutional infrastructure for software-based works feels irresponsible. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the bibliography) and to learn of emerging institutional initiatives. If in 2016, the most prominent institutions in the world have fewer software-based works in their collections than I have fingers and toes, that's certainly better than ten years ago.
+It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. It's painful to read that this lack of understanding might be preventing software-based works from being collected[citation] and from entering public institutions, therefore excluding these works from the historical record. For artists who emerged working with software as their primary  medium, the missing institutional infrastructure for software-based works feels irresponsible. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the bibliography) and to learn of emerging institutional initiatives.
 
 As artists, we have a responsibility to maximize the advantages of working with software and to minimize the disadvantages. To recap, [MORE]...
 
-The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on an off-the-shelf screen or a carefully installed off-the-shelf projector.
+The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on a mass-market screen or a mass-market projector.
 
 [MORE]
 

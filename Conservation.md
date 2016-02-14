@@ -1,4 +1,4 @@
-_Extremely rough and incomplete draft 18 January 2016_
+_Extremely rough and incomplete draft 13 February 2016_
 
 [Note: I feel this document has shifted toward and uncomfortable mix of personal and general statements about software-based art conservation. I'll re-evaluate it.]
 
@@ -14,7 +14,9 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 [MORE, MORE, MORE]
 
-#### Free Software [This section is too rough, needs more research and work]
+#### Free Software 
+
+[This section is too rough, needs more research and work]
 
 _Free software_, where the word _free_ refers to _freedom_, is the foundation of software-based art conservation. The often-used term _open source_ means something similar, but the contentious differences between the two are a topic for another text. The acronym FOSS (free, open source software) is frequently used as a compromise between the two points of view and I'll use it here to refer to the idea in common, that the source code for software is available. The politics that distinguish the two terms are important, but pragmatically, both _free_ and _open source_ software, as well as open standards, are essential for maintaining a work over a long period of time. 
 
@@ -28,13 +30,11 @@ When a work is acquired, the complete source code for Processing is included alo
 
 #### The Source Code is not "The Work"
 
-Despite my use of Processing, a good choice for conservation for the reasons stated above, my software-based works are not dependent on Processing. The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work) text, the software is not important &mdash; the instructions encoded in the source code are the core work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints (see the [Documentation](https://github.com/REAS/studio/wiki/Documentation) text) and the source code are the guides to emulating the work or to migrate it to new programming languages and hardware platforms. Each work can be implemented in a range of different contemporary programming languages and environments and will be able to be either emulated or migrated to other languages and programming environments in the future. As an example, at the time of this writing in 2016, much of my work can be encoded in C++ or JavaScript. In fact, my work was mostly written in C++ prior to the development of Processing.
-
-[MORE]
+Even though most of my software is written with the Processing platform, my software-based works are not dependent on Processing. The software is provided as one instance of the work, but as mentioned in [The Work](https://github.com/REAS/studio/wiki/The-Work) text, the software is not important &mdash; the instructions encoded in the source code are the core work. These instructions can be ported from one programming language to another and can be run on different hardware as media technologies shift. The documentation prints (see the [Documentation](https://github.com/REAS/studio/wiki/Documentation) text) and the source code are the guides to emulating the work or to migrate it to new programming languages and hardware platforms. Each work can be implemented in a range of different contemporary programming languages and environments and will be able to be either emulated or migrated to other languages and programming environments in the future. As an example, at the time of this writing in 2016, much of my work can be migrated to C++ or JavaScript. In fact, my work was mostly written in C++ prior to the development and evolution of Processing. 
 
 #### Installing Software
 
-If a software-based work is created for a web browser, a phone, a tablet, or a gaming platform that work doesn't have installation specifications; it's viewed through those devices. The majority of my work, however, requires a careful physical installation that includes a screen or projector and hiding wires and a computer. The physical installation in the space must be meticulous and it is therefore challenging. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure. Mounting the projectors, concealing the wiring, and then calibrating the software to match the architecture is exacting and challenging work. [KTTV...] 
+If a software-based work is created for a web browser, a phone, a tablet, or a gaming platform that work doesn't have installation specifications; it's viewed through those devices. The majority of my work, however, requires a careful physical installation that includes a screen or projector, a computer, and wires for power and video signals. The physical installation in the space must be meticulous and it is therefore challenging. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure. Mounting the projectors, obscuring the wiring, and then calibrating the software to match the architecture is exacting and challenging work. Most of the installations of my work are less elaborate. For example, a work like KTTV is displayed on horizontal screen. This installation is simpler, but the details are extremely important. The position of the screen, the make and model of the screen, the treatment of the wires, and location of the computer (hidden from sight), and the computer specifications are attributes of the work that must be done according to the installation guidelines for each work. These guidelines specify dimensions, equipment details, and other installation notes like wall color and light levels.
 
 #### Min/Max
 

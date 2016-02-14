@@ -4,6 +4,8 @@ _Extremely rough and incomplete draft 13 February 2016_
 
 This text is about conserving software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through experts' texts on the subject, and opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
 
+It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the Bibliography) and to learn more about emerging institutional initiatives.
+
 This document is focused on my own work, which occupies one narrow category within the larger concerns of conservation, but it also introduces some of the general issues on the topic as I understand them in order to put my own software-based works in context. For a larger view of media art conservation from the point of view of an artist, see the excellent ["Best practices for conservation of media art"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
 
 #### Software-based Art
@@ -38,9 +40,7 @@ If a software-based work is created for a web browser, a phone, a tablet, or a g
 
 #### Min/Max
 
-It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. It's painful to read that this lack of understanding might be preventing software-based works from being collected[citation] and from entering public institutions, therefore excluding these works from the historical record. For artists who emerged working with software as their primary  medium, the missing institutional infrastructure for software-based works feels irresponsible. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the bibliography) and to learn of emerging institutional initiatives.
-
-As artists, we have a responsibility to maximize the advantages of working with software and to minimize the disadvantages. To recap, [MORE]...
+As artists, we have a responsibility to maximize the advantages of working with software and to minimize the disadvantages. What does this mean? [MORE]
 
 The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on a mass-market screen or a mass-market projector.
 
@@ -94,3 +94,5 @@ Conserving a work of visual art made in a traditional medium, such as a fresco, 
 This work was made for off-the-shelf computers and displays, it has no custom electronics or rarified hardware. 
 
 The only thing in the way of preserving a piece of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned above define a range of options for ensuring the work can be viewed in perpetuity. 
+
+It's painful to read that this lack of understanding might be preventing software-based works from being collected[citation] and from entering public institutions, therefore excluding these works from the historical record. For artists who emerged working with software as their primary  medium, the missing institutional infrastructure for software-based works if frustrating. 

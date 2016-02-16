@@ -1,7 +1,7 @@
 _Extremely rough and incomplete draft 13 February 2016_
 
 
-This text is about conserving software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through experts' texts on the subject, and opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
+This text is about the conservation of software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through experts' texts on the subject, and opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
 
 It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the Bibliography) and to learn more about emerging institutional initiatives.
 

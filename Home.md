@@ -1,4 +1,4 @@
-Through these documents, I aim to define the core of what I create and how it fits into larger discussions around art and conservation. I also aim to clearly describe how to install and maintain the work for exhibitions. These are evolving high-level documents that are not about individual artworks. They are written primarily for galleries, curators, and collectors.
+Through these documents, I aim to define the core of what I create and how it fits into larger discussions around art and conservation. I also aim to clearly describe how to install and maintain the work for exhibitions. These are evolving, high-level documents that are not about individual artworks. They are written primarily for galleries, curators, and collectors.
 
 There are five documents, including this one:
 
@@ -14,15 +14,3 @@ There are five documents, including this one:
 
 Casey Reas
 18 March 2016
-
-This is a public collection of documents for REAS Studio.
-
-[Installation](https://github.com/REAS/studio/wiki/Installation)
-
-[The Work](https://github.com/REAS/studio/wiki/The-Work)
-
-[Documentation](https://github.com/REAS/studio/wiki/Documentation)
-
-[Conservation](https://github.com/REAS/studio/wiki/Conservation)
-
-[Acquisition](https://github.com/REAS/studio/wiki/Acquisition)

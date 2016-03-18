@@ -4,7 +4,7 @@ The Documentation of the Work includes:
 - Secure Digital (SD) card with software and data
 - Source code on archival paper and on disks
 - README text file with instructions on disks
-- Set of signed, archival documentation prints (still images of the software)
+- Set of signed, archival documentation prints
 - Aluminum box
 
 The source code has been included with the Documentation since 2014. If the Work was collected prior, the source is available on request. SD cards have been included with the Documentation since 2016. 

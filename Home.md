@@ -12,4 +12,4 @@ There are five documents:
 
 "[Acquisition](https://github.com/REAS/studio/wiki/Acquisition)" discusses the responsibilities of a collection in relation to a work.
 
-Casey Reas, 18 March 2016
+—Casey Reas, 18 March 2016

@@ -6,7 +6,7 @@ There are five documents:
 
 "[Installation](https://github.com/REAS/studio/wiki/Installation)" is a living document that is updated as technologies that suppport the work change.
 
-"[Documentation](https://github.com/REAS/studio/wiki/Documentation)" defines the images, data, and code that document the work.
+"[Documentation](https://github.com/REAS/studio/wiki/Documentation)" defines the images, data, and code that archive the work.
 
 "[Conservation](https://github.com/REAS/studio/wiki/Conservation)" summarizes ideas around software-based artworks and defines how they specifically relate to the work.
 

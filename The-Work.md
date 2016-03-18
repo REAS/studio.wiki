@@ -1,4 +1,4 @@
-_DRAFT 15 FEBRUARY 2016_
+_DRAFT 16 JAN 2016 to 15 FEB 2016_
 
 The _Work_ is continuous changing; at each moment it's different than it was before. This is in contrast to a drawing or painting that is largely fixed in time. It's in contrast to a work in film or video that is in constant motion, but has a fixed beginning, end, or loop. Of course these works change with the light in the room, as the materials degrade, and through our experience of viewing them, etc. but that's a different kind of change. This work is most like a performance that is free to follow variable and unexpected paths. The Work is visual media and it's time-based media, but it's also conditional media. What is _conditional media_? It's an _open work_, as defined by Eco in _Opera aperta_.
 

@@ -1,13 +1,13 @@
 _Extremely rough and incomplete draft 13 February 2016_
 
 
-This text is about the conservation of software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through experience, ideas gleaned through experts' texts on the subject, and opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
+This text is about the conservation of software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through direct experience combined with ideas gleaned through experts' texts on the subject as well as opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
 
 It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the Bibliography) and to learn more about emerging institutional initiatives.
 
 This document is focused on my own work, which occupies one narrow category within the larger concerns of conservation, but it also introduces some of the general issues on the topic as I understand them in order to put my own software-based works in context. For a larger view of media art conservation from the point of view of an artist, see the excellent ["Best practices for conservation of media art"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
 
-#### Software-based Art
+#### Software-based Work
 
 Software-based works are among the most archival media in the visual arts, but knowledge in this domain is currently rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. He refers to the most common conservation as _storage_, "[QUOTE]". Storage is a poor technique for software-based work, but the other options of _emulation_, _migration_, and _reinterpretation_ are powerful alternatives.  
 
@@ -17,13 +17,13 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 #### Free Software 
 
-[This section is too rough, needs more research and work]
+_Free software_, where the word _free_ refers to _freedom_, is the foundation of software-based art conservation. The often-used term _open source_ means something similar, but the contentious differences between the two are a topic for another text. The acronyms FOSS (free, open source software) and FLOSS (free, libre, open source software) are frequently used as a compromise between the two points of view and I'll use FOSS here to refer to the idea in common, that the source code for the software is available. The points of view that distinguish the two terms are important, but pragmatically, both _free_ and _open source_ software, as well as open standards, are essential for maintaining a work over a long period of time. 
 
-_Free software_, where the word _free_ refers to _freedom_, is the foundation of software-based art conservation. The often-used term _open source_ means something similar, but the contentious differences between the two are a topic for another text. The acronyms FOSS (free, open source software) and FLOSS (free, libre, open source software) are frequently used as a compromise between the two points of view and I'll use FOSS here to refer to the idea in common, that the source code for the software is available. The politics that distinguish the two terms are important, but pragmatically, both _free_ and _open source_ software, as well as open standards, are essential for maintaining a work over a long period of time. 
+I've heard horrifying anecdotes from colleagues who have used proprietary software in their work. If a software product is discontinued or a company disappears completely, aging software tools can become impossible to run as the technologies surrounding them move forward. Proprietary (or closed source) software is in conflict with conservation &mdash; it's a black box that cannot be opened. 
 
-I've heard horrifying anecdotes from colleagues who have used proprietary software in their work. If a software product is discontinued or a company disappears completely, over time, aging software tools can become impossible to run as the technologies surrounding them more forward. Proprietary (or closed source) software is in opposition to conservation &mdash; it's a black box that cannot be opened. Of course open source software projects also discontinue development, but the open source community is more robust and flexible than failed or discontinued proprietary software. 
+Open source software projects are also abandoned, but the open source community is more robust and flexible than failed or discontinued proprietary software. When a large groups of people are using and contributing to a FOSS project, it can have a long lifespan and as experience shows, it can bounce back from changes in leadership. 
 
-[MORE]
+[MORE?]
 
 #### Processing...
 
@@ -31,7 +31,7 @@ Since 2003, the majority my software has been written with Processing, a widely 
 
 The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of the source code for my software-based work. These resources will allow the source code to be legible far into the future and they are a guide to migrating the work to future platforms.
 
-When a work is acquired, the complete source code for Processing is included along with the source code for the work. The source code for Processing is public and open source. Processing does rely on Java, which is admittedly volatile and outside of our control. However, Java is one of the most widely used Programming languages in academia and professionally so there are many reasons to believe the language will continue to be used and there will be expertise surrounding it for decades to come.
+When a work is acquired, the complete source code for Processing is included along with the source code for the work. The source code for Processing is public and open source. Processing does rely on Java, which is admittedly volatile and outside of our control. However, Java is one of the most widely used Programming languages in academia and industray so there are many reasons to believe the language will continue to be used and there will be expertise surrounding it for decades to come.
 
 #### The Source Code is not "The Work"
 
@@ -39,11 +39,11 @@ Even though most of my software is written with the Processing platform, my soft
 
 #### Installing Software
 
-If a software-based work is created for a web browser, a phone, a tablet, or a gaming platform that work doesn't have installation specifications; it's viewed through those devices. The majority of my work, however, requires a careful physical installation that includes a screen or projector, a computer, and wires for power and video signals. The physical installation in the space must be meticulous and it is therefore challenging. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure. Mounting the projectors, obscuring the wiring, and then calibrating the software to match the architecture is exacting and challenging work. Most of the installations of my work are less elaborate. For example, a work like KTTV is displayed on horizontal screen. This installation is simpler, but the details are extremely important. The position of the screen, the make and model of the screen, the treatment of the wires, and location of the computer (hidden from sight), and the computer specifications are attributes of the work that must be done according to the installation guidelines for each work. These guidelines specify dimensions, equipment details, and other installation notes like wall color and light levels.
+If a software-based work is created for a web browser, a phone, or a gaming platform, that work doesn't have physical installation specifications for a gallery space; it's viewed through those devices. The majority of my work, however, requires a careful physical installation that includes a screen or projector, a computer, and wires for power and video signals. The physical installation in the space must be meticulous and it is therefore challenging. For example, for the physical installation of _Casey Reas Love Los Angeles_, my contribution to the collaborative [_Textile Room_](http://reas.com/textile_room/), the software involves a detailed projection mapping onto the built structure. Mounting the projectors, obscuring the wiring, and then calibrating the software to match the architecture is exacting and difficult work. Most of the installations of my work are less elaborate. For example, a work like KTTV is displayed on horizontal screen so the installation is simpler, but the details are extremely important. The position of the screen, the make and model of the screen, the light in the room, the location of the computer (hidden from sight), and the computer specifications are attributes of the work that must be done according to the installation guidelines for each work. These guidelines specify dimensions, equipment details, and other installation notes like wall color and light levels.
 
 #### Min/Max
 
-As artists, we have a responsibility to maximize the advantages of working with software and to minimize the disadvantages. What does this mean? [MORE]
+Artists working with software have a responsibility to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? [MORE]
 
 The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on a mass-market screen or a mass-market projector.
 

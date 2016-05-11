@@ -9,11 +9,17 @@ This document is focused on my own work, which occupies one narrow category with
 
 #### Software-based Work
 
-Software-based works are among the most archival in the visual arts, but knowledge in this domain is rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. He refers to the most common conservation technique as _storage_, "[QUOTE]". Storage is a poor technique for software-based work, but the other options of _emulation_, _migration_, and _reinterpretation_ are powerful alternatives.  
+Software-based works are among the most archival in the visual arts, but knowledge in this domain is rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. He discusses to the most common conservation technique as _storage_, "Storage captures matter and puts it in a box, on a shelf, under glass, in a climate-controlled vault deep in a mountain. There, stored culture waits in a form a suspended animation..." Storage is a poor technique for software-based work, but the other options of _emulation_, _migration_, and _reinterpretation_ are powerful alternatives. 
 
-To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
+Emulation is technique where one computer impersonates another. For example, a MacBook Pro in 2016 behaving like a Commodore 64 from 1982. Using this example of emulation, a program written for the Commodore 64 in 1982 can look and feel nearly identical to how it did then. Because new machines are more powerful than the older machines, the older software can be entirely simulated within a new machine with high fidelity. 
 
-[MORE, MORE, MORE]
+More so than with emulation, migration can alter a works look and feel more substantially.  
+
+Finally, reinterpretation is ??.
+
+To make the larger point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
+
+When examining a software-based work within the frames of emulation, migration, and reinterpretation, how are decisions made? I think it's best for the direction to be indicated by the artist. For example, some works require a fixed dimension that lend themselves more to emulation, while others are more flexible with resolution so that migration is more ideal. For other works, such as my own Process series of work, the point of the work is the be interpreted in unique ways, so reinterpretation is ideal. If the artist doesn't state a preference or it's not implied through the documentation, it's the conservator's choice. 
 
 #### Free Software 
 

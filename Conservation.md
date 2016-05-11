@@ -1,4 +1,4 @@
-_Extremely rough and incomplete draft 13 February 2016_
+_Rough draft 11 May 2016_
 
 
 This text is about the conservation of software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through direct experience combined with ideas gleaned through experts' texts on the subject, as well as opinions and technical information gained through discussions over the years with conservators, galleries, and institutions. 
@@ -41,11 +41,9 @@ If a software-based work is created for a web browser, a phone, or a gaming plat
 
 #### Min/Max
 
-My approach to working with software is to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? [MORE]
+My approach to working with software is to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? In essence, it's using widely available hardware to display and run the work, to use open-source software tools and formats as much as possible, and to be meticulous in documenting these decisions. The priority is to keep the technology as minimal and simple as possible. This is in contrast to making custom electronics and using rarified hardware. Another strategy is to keep the code simple. For instance, much of my work is no longer than a few hundred lines of code. This makes the process of _migration_ simpler in the future, when it's necessary.
 
-The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on a mass-market screen or a mass-market projector.
-
-[MORE]
+The only thing in the way of preserving a work of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned here document a range of considerations and options for ensuring a work can be viewed in perpetuity.
 
 ##### Bibliography
 - Engel, Deena and Glenn Wharton. "Reading between the lines: Source code documentation as a conservation strategy for software-based art." Studies in Conservation, Vol. 59 No. 6,  2014. _Presents two case studies from the Museum of Modern Art, one created with Processing._ 
@@ -70,30 +68,3 @@ The software components of my work created to date are minimal &mdash; they are 
 - Rose Goldsen Archive of New Media Art at Cornell University http://goldsen.library.cornell.edu/
 - Library of Congress Digital Preservation http://blogs.loc.gov/digitalpreservation/
 - American Institute for Conservation Electronic Media Group (AIC EMG) http://cool.conservation-us.org/coolaic/sg/emg/library/index.html
-
----
-
-#### Notes on Emulation
-
-_I don't have a good spot for this, but I feel it's important and interesting for a general audience_
-
-Frodo / Commodore 64  
-Sheepshaver / PowerPC    
-Boxer / DOS  
-Stella / Atari 2600  
-
-https://archive.org/details/software/
-http://www.myabandonware.com/
-
----
-
-_Text scraps from the writing process_
-
-[Cut from above]
-Conserving a work of visual art made in a traditional medium, such as a fresco, is difficult but it's a challenge that has been institutionalized. Professionals are trained to negotiate the difficulty while knowledge of specific conservation techniques are well documented. Conserving newer media like photography and film is also a difficult talk, but again, it's a cultural priority that is now embedded in well-established institutions.
-
-This work was made for off-the-shelf computers and displays, it has no custom electronics or rarified hardware. 
-
-The only thing in the way of preserving a piece of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned above define a range of options for ensuring the work can be viewed in perpetuity. 
-
-It's painful to read that this lack of understanding might be preventing software-based works from being collected[citation] and from entering public institutions, therefore excluding these works from the historical record. For artists who emerged working with software as their primary  medium, the missing institutional infrastructure for software-based works if frustrating. 

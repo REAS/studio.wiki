@@ -1,7 +1,7 @@
 _Extremely rough and incomplete draft 13 February 2016_
 
 
-This text is about the conservation of software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through direct experience combined with ideas gleaned through experts' texts on the subject as well as opinions and technical information gained through various emails over the years with conservators, galleries, and institutions. 
+This text is about the conservation of software-based artworks, but it's important to say is that I'm not a conservator &mdash; I'm an artist who has been exhibiting software for about twenty years, depending on where we start counting. What I know about conservation is practical knowledge hard-won through direct experience combined with ideas gleaned through experts' texts on the subject, as well as opinions and technical information gained through discussions over the years with conservators, galleries, and institutions. 
 
 It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the Bibliography) and to learn more about emerging institutional initiatives.
 
@@ -9,7 +9,7 @@ This document is focused on my own work, which occupies one narrow category with
 
 #### Software-based Work
 
-Software-based works are among the most archival media in the visual arts, but knowledge in this domain is currently rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. He refers to the most common conservation as _storage_, "[QUOTE]". Storage is a poor technique for software-based work, but the other options of _emulation_, _migration_, and _reinterpretation_ are powerful alternatives.  
+Software-based works are among the most archival in the visual arts, but knowledge in this domain is rarified and scattered. Software-based works are fragile in relation to the technologies required to support them, but they are robust because they aren't embedded into a specific material form like a drawing or sculpture. As introduced by Jon Ippolito in his co-authored book _Re-collection: Art, New Media, and Social Memory_, works in software can be _emulated_, _migrated_, or _reinterpreted_ to avoid the issues that cause more essentially physical forms of art to degrade over time. He refers to the most common conservation technique as _storage_, "[QUOTE]". Storage is a poor technique for software-based work, but the other options of _emulation_, _migration_, and _reinterpretation_ are powerful alternatives.  
 
 To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 

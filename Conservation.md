@@ -19,11 +19,9 @@ To make the point, Ippolito compares the work of Eva Hesse to Sol LeWitt. [MORE]
 
 _Free software_, where the word _free_ refers to _freedom_, is the foundation of software-based art conservation. The often-used term _open source_ means something similar, but the contentious differences between the two are a topic for another text. The acronyms FOSS (free, open source software) and FLOSS (free, libre, open source software) are frequently used as a compromise between the two points of view and I'll use FOSS here to refer to the idea in common, that the source code for the software is available. The points of view that distinguish the two terms are important, but pragmatically, both _free_ and _open source_ software, as well as open standards, are essential for maintaining a work over a long period of time. 
 
-I've heard horrifying anecdotes from colleagues who have used proprietary software in their work. If a software product is discontinued or a company disappears completely, aging software tools can become impossible to run as the technologies surrounding them move forward. Proprietary (or closed source) software is in conflict with conservation &mdash; it's a black box that cannot be opened. 
+I've heard horrifying anecdotes from colleagues who have used proprietary software in their work. If a software product is discontinued or a company disappears completely, aging software tools can become impossible to run as the technologies surrounding them move forward. Proprietary (or closed source) software is in conflict with conservation &mdash; it's a black box that cannot be opened. With proprietary software, the artist and the collector have no agency in decisions about the conservation of an artwork.
 
-Open source software projects are also abandoned, but the open source community is more robust and flexible than failed or discontinued proprietary software. When a large groups of people are using and contributing to a FOSS project, it can have a long lifespan and as experience shows, it can bounce back from changes in leadership. 
-
-[MORE?]
+Open source software projects are also abandoned, but the open source community is more robust and flexible than failed or discontinued proprietary software. When a large groups of people are using and contributing to a FOSS project, it can have a long lifespan and as experience shows, it can bounce back from changes in leadership. With an open source project, it's not always practical to keep it going, but it's always possible. In contrast, it's typically impossible to keep close-source software going after its discontinued by its developers.
 
 #### Processing...
 
@@ -31,7 +29,7 @@ Since 2003, the majority my software has been written with Processing, a widely 
 
 The complete Processing language reference is documented online and is included with each downloaded version of the software. Additionally, it is documented in print in more than a dozen books. I'm the co-author of the comprehensive book _Processing: A Programming Handbook for Visual Artists and Designers_, published by MIT Press first in 2007 and with a second edition in 2014. The Processing language reference and these publications explain the language components of the source code for my software-based work. These resources will allow the source code to be legible far into the future and they are a guide to migrating the work to future platforms.
 
-When a work is acquired, the complete source code for Processing is included along with the source code for the work. The source code for Processing is public and open source. Processing does rely on Java, which is admittedly volatile and outside of our control. However, Java is one of the most widely used Programming languages in academia and industray so there are many reasons to believe the language will continue to be used and there will be expertise surrounding it for decades to come.
+When a work is acquired, the complete source code for Processing is included along with the source code for the work. The source code for Processing is public and open source. Processing does rely on Java, which is admittedly volatile and outside of our control. However, Java is one of the most widely used Programming languages in academia and industry so there are many reasons to believe the language will continue to be used and there will be expertise surrounding it for decades to come.
 
 #### The Source Code is not "The Work"
 
@@ -43,7 +41,7 @@ If a software-based work is created for a web browser, a phone, or a gaming plat
 
 #### Min/Max
 
-Artists working with software have a responsibility to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? [MORE]
+My approach to working with software is to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? [MORE]
 
 The software components of my work created to date are minimal &mdash; they are a few hundred lines of source code (or shorter) that are displayed on a mass-market screen or a mass-market projector.
 

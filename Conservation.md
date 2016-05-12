@@ -47,9 +47,9 @@ If a software-based work is created for a web browser, a phone, or a gaming plat
 
 #### Min/Max
 
-My approach to working with software is to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? In essence, it's using widely available hardware to display and run the work, to use open-source software tools and formats as much as possible, and to be meticulous in documenting these decisions. The priority is to keep the technology as minimal and simple as possible. This is in contrast to making custom electronics and using rarified hardware. Another strategy is to keep the code simple. For instance, much of my work is no longer than a few hundred lines of code. This makes the process of _migration_ simpler in the future, when it's necessary.
+My approach to working with software is to maximize the advantages of working with the medium and to minimize the disadvantages. What does this mean? In essence, it's using widely available hardware to display and run the work, using open-source software tools and formats as much as possible, and being meticulous in documenting these decisions. The priority is to keep the technology as minimal and simple as possible. This is in contrast to making custom electronics and using rarified hardware. Another strategy is to keep the code simple. For instance, much of my work is no longer than a few hundred lines of code. This makes the process of _migration_ simpler in the future, when it's necessary.
 
-The only thing in the way of preserving a work of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned here define a range of considerations and options for ensuring a work can be viewed in perpetuity.
+The only thing obstructing the preservation of a work of software-based art is caring enough about a particular piece of work to conserve it. The techniques mentioned here define a range of considerations and options for ensuring a work can be viewed in perpetuity.
 
 
 ##### Bibliography

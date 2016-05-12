@@ -2,7 +2,7 @@ This text is about the conservation of software-based artworks, but it's importa
 
 It feels obvious to write that every medium, including software, has its advantages and disadvantages in relation to conservation. However, I feel there is such little understanding around software-based art in 2016 that many conservators imagine only the disadvantages. In researching the field to write this document, I was heartened to be reminded of the ambitious work of pioneering curators and conservators (see the Bibliography) and to learn more about emerging institutional initiatives.
 
-This document is focused on my own work, which occupies one narrow category within the larger concerns of conservation, but it also introduces some of the general issues on the topic as I understand them in order to put my own software-based works in context. For a larger view of media art conservation from the point of view of an artist, see the excellent ["Best practices for conservation of media art"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
+This document is focused on my own work, which occupies one narrow category within the larger concerns of conservation, but it also introduces some of the general issues on the topic as I understand them in order to put my own software-based works in context. For a larger view of media art conservation from the point of view of an artist, see the excellent ["Best practices for conservation of media art from an artist’s perspective"](https://github.com/antimodular/Best-practices-for-conservation-of-media-art) by Rafael Lozano-Hemmer ([@antimodular](https://github.com/antimodular)).
 
 #### Software-based Work
 

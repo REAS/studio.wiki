@@ -1,13 +1,15 @@
 The Documentation of the Work includes:
-- Gold archive optical disk with software and data
-- Silver optical disk with software and data
+- Gold archive optical disk with software and data, signed
+- Silver optical disk with software and data, signed
 - Secure Digital (SD) cards with software and data
-- Source code on archival paper and on disks
-- README text file with instructions on disks
-- Set of signed, archival documentation prints
-- Aluminum box
+- Source code on archival paper and on disks and SD cards
+- README text file with instructions on disks and SD cards
+- Set of six archival documentation prints, signed and numbered
+- Video documentation of running software, two minutes
+- Installation guidelines PDF file
+- Laser-etched aluminum box
 
-The source code has been included with the Documentation since 2014. If the Work was collected prior, the source is available on request. SD cards have been included with the Documentation since 2016. 
+The source code has been included with the Documentation since 2014. If the Work was collected prior, the source is available on request. SD cards have been included with the Documentation since the start of 2016. Installation guideline PDF files and video documentation have been included since October 2016. 
 
 Please refer to [The Work](https://github.com/REAS/studio/wiki/The-Work) and [Conservation](https://github.com/REAS/studio/wiki/Conservation) documents for additional essential information.
 

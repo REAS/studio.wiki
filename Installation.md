@@ -84,7 +84,7 @@ _Some works require Soundflower to route the sound correctly. This is referenced
 
 Install Soundflower from http://soundflower.en.softonic.com/mac/download#downloading
 * Open the Sound window in System Preferences and set Soundflower (2 channel) as input and output 
-* Make sure the Built-in Output volume of the computer is muted 
+* Make sure the Built-in Output volume of the computer is set to 0 
 
 ![Sound Input](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-input.png)
 ![Sound Output](https://github.com/REAS/studio/blob/master/images/installation-os-x-10/reas-install-sound-output.png)

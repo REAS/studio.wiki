@@ -1,6 +1,6 @@
 The Documentation of the Work includes:
-- Gold archive optical disk with software and data, signed
-- Silver optical disk with software and data, signed
+- ~~Gold archive optical disk with software and data, signed~~
+- ~~Silver optical disk with software and data, signed~~
 - Two secure digital (SD) cards with software and data
 - Source code on archival paper and on disks and SD cards
 - README text file with instructions on disks and SD cards
